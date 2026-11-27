@@ -114,14 +114,14 @@ footer a{color:inherit}
   <div class="result" id="result" aria-live="polite">
    <p id="t-r1"></p>
    <a class="btn" id="mail" href="#"></a>
-   <p class="small"><span id="t-r2"></span> <strong>urimbexheti@hotmail.com</strong></p>
+   <p class="small"><span id="t-r2"></span> <strong>urimbexheti@gmail.com</strong></p>
   </div>
  </div></section>
 </main>
 
 <footer class="band"><div class="wrap">
  <p id="t-foot"></p>
- <p><a href="index.html">Invest in Kosovo Advisory</a> · <a href="https://www.linkedin.com/groups/3712862/">LinkedIn: Invest in Kosovo</a> · urimbexheti@hotmail.com</p>
+ <p><a href="index.html">Invest in Kosovo Advisory</a> · <a href="https://www.linkedin.com/groups/3712862/">LinkedIn: Invest in Kosovo</a> · urimbexheti@gmail.com</p>
 </div></footer>
 
 <script>
@@ -215,7 +215,7 @@ $("f").addEventListener("submit",e=>{
  $("err").textContent="";
  const body=`Name: ${$("name").value.trim()}\nEmail: ${em}\nLanguage: ${$("lang").value}\nPilot property check: ${$("pilot").checked?"YES":"no"}\nConsent to email contact: yes`;
  const subj=($("pilot").checked?"Pilot check + ":"")+"Kosovo property checklist request";
- $("mail").href="mailto:urimbexheti@hotmail.com?subject="+encodeURIComponent(subj)+"&body="+encodeURIComponent(body);
+ $("mail").href="mailto:urimbexheti@gmail.com?subject="+encodeURIComponent(subj)+"&body="+encodeURIComponent(body);
  $("result").classList.add("show");$("result").scrollIntoView({behavior:"smooth",block:"nearest"});
 });
 render(location.hash.slice(1)||"en");
