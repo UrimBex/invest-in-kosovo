@@ -12,6 +12,7 @@ Static site served by GitHub Pages.
 {
  "id": "topic-short-slug-YYYY-MM-DD",
  "date": "YYYY-MM-DD",
+ "country": "Kosovo | Albania | North Macedonia | Region",
  "category": "Macro | Central bank | Investment climate | Trade | Banking & finance | Real estate | Energy | Policy & regulation | EU & region | Companies & deals",
  "headline": "own words, max 100 characters",
  "summary": "2 sentences, facts only",

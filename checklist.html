@@ -49,6 +49,7 @@ input[type=text],input[type=email],select{font:16px "Red Hat Text",sans-serif;mi
 .tick input{width:22px;height:22px;margin-top:2px;flex:none}
 .btn{font:700 16px "Red Hat Text",sans-serif;min-height:48px;padding:0 22px;border:0;border-radius:24px;background:var(--blue);color:#fff;cursor:pointer;justify-self:start}
 .err{color:#c0392b;font-size:14px;min-height:1em;margin:0}
+.extra{margin-top:36px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,30px)}.extra h2{font:700 clamp(22px,3vw,28px)/1.15 "Red Hat Display",sans-serif;margin:0 0 8px}.xgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.xh{font:700 19px "Red Hat Display",sans-serif;color:var(--blue);margin:8px 0}:root[data-theme=dark] .xh{color:#9fb5f2}.extra dt{font-weight:700;margin-top:10px}.extra dd{margin:2px 0 0;color:var(--mute)}@media(max-width:760px){.xgrid{grid-template-columns:minmax(0,1fr)}}
 .result{display:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;max-width:560px}
 .result.show{display:block}
 .result a.btn{display:inline-flex;align-items:center;text-decoration:none;margin:8px 0}
@@ -94,6 +95,8 @@ footer a{color:inherit}
  <section class="band"><div class="wrap">
   <ol class="checks" id="checks"></ol>
   <p class="note" id="t-note"></p>
+  <div class="extra" id="extra"><h2 id="t-rt"></h2><p class="note" id="t-rn" style="margin-top:0"></p>
+   <div class="xgrid"><div><h3 class="xh" id="t-alt"></h3><dl id="xal"></dl></div><div><h3 class="xh" id="t-mkt"></h3><dl id="xmk"></dl></div></div></div>
  </div></section>
 
  <section class="band pilot"><div class="wrap grid">
@@ -129,7 +132,7 @@ footer a{color:inherit}
 <script>
 {
 const T={
-en:{title:"10 checks before you buy property in Kosovo",sub:"A free checklist for diaspora and foreign buyers, from the Invest in Kosovo LinkedIn group.",
+en:{title:"10 checks before you buy property in Kosovo",sub:"A free checklist for diaspora and foreign buyers, from the Invest in Kosovo LinkedIn group, with extra checks for Albania and North Macedonia.",
 checks:[
 ["Ownership","Get a current certificate of property rights from the municipal cadastral office and make sure the seller's name and ID match. Buying off-plan? Check who owns the land and ask for the developer–landowner agreement, because some flats are often promised to the landowner."],
 ["Mortgages and restrictions","Confirm on the certificate that there is no mortgage, lien or court ban. If the developer's bank holds a mortgage, get written confirmation of how your unit will be released."],
@@ -150,7 +153,7 @@ lname:"Name",lemail:"Email",llang:"Preferred language",lpilot:"I'm interested in
 submit:"Request the checklist",eEmail:"Please enter a valid email address.",eConsent:"Please tick the consent box.",
 r1:"Almost done. Tap the button to send your request from your email app.",mail:"Send my request",r2:"If nothing opens, email your details to",
 foot:"Published by the Invest in Kosovo LinkedIn group (since 2010). Your details are used only to reply to you and send updates you asked for."},
-sq:{title:"10 kontrolle para se të blini pronë në Kosovë",sub:"Listë kontrolli falas për diasporën dhe blerësit e huaj, nga grupi Invest in Kosovo në LinkedIn.",
+sq:{title:"10 kontrolle para se të blini pronë në Kosovë",sub:"Listë kontrolli falas për diasporën dhe blerësit e huaj, nga grupi Invest in Kosovo në LinkedIn, me kontrolle shtesë për Shqipërinë dhe Maqedoninë e Veriut.",
 checks:[
 ["Pronësia","Merrni certifikatën e përditësuar të të drejtave pronësore nga zyra kadastrale komunale dhe sigurohuni që emri dhe letërnjoftimi i shitësit përputhen. Po blini banesë në ndërtim? Kontrolloni kush e ka pronësinë e tokës dhe kërkoni marrëveshjen mes ndërtuesit dhe pronarit të tokës, sepse një pjesë e banesave shpesh i takon pronarit të tokës."],
 ["Hipotekat dhe ndalesat","Verifikoni në certifikatë që nuk ka hipotekë, barrë apo ndalesë gjyqësore. Nëse banka e ndërtuesit ka hipotekë, kërkoni konfirmim me shkrim se si do të lirohet njësia juaj."],
@@ -171,7 +174,7 @@ lname:"Emri",lemail:"Email",llang:"Gjuha e preferuar",lpilot:"Jam i interesuar p
 submit:"Kërko listën",eEmail:"Ju lutem shkruani një adresë email të vlefshme.",eConsent:"Ju lutem shënoni kutinë e pëlqimit.",
 r1:"Pothuajse gati. Shtypni butonin për ta dërguar kërkesën nga aplikacioni juaj i emailit.",mail:"Dërgo kërkesën",r2:"Nëse nuk hapet asgjë, dërgoni të dhënat tuaja në",
 foot:"Publikuar nga grupi Invest in Kosovo në LinkedIn (që nga 2010). Të dhënat tuaja përdoren vetëm për t'ju përgjigjur dhe për njoftimet që keni kërkuar."},
-de:{title:"10 Prüfungen vor dem Immobilienkauf im Kosovo",sub:"Eine kostenlose Checkliste für die Diaspora und ausländische Käufer, aus der LinkedIn-Gruppe Invest in Kosovo.",
+de:{title:"10 Prüfungen vor dem Immobilienkauf im Kosovo",sub:"Eine kostenlose Checkliste für die Diaspora und ausländische Käufer, aus der LinkedIn-Gruppe Invest in Kosovo, mit zusätzlichen Prüfungen für Albanien und Nordmazedonien.",
 checks:[
 ["Eigentum","Holen Sie ein aktuelles Zertifikat über die Eigentumsrechte beim kommunalen Katasteramt ein und prüfen Sie, ob Name und Ausweis des Verkäufers übereinstimmen. Kauf vom Plan? Prüfen Sie, wem das Grundstück gehört, und verlangen Sie den Vertrag zwischen Bauträger und Grundstückseigentümer, denn ein Teil der Wohnungen ist oft dem Grundstückseigentümer zugesagt."],
 ["Hypotheken und Beschränkungen","Prüfen Sie anhand des Zertifikats, dass keine Hypothek, Belastung oder gerichtliche Sperre eingetragen ist. Hat die Bank des Bauträgers eine Hypothek, lassen Sie sich schriftlich bestätigen, wie Ihre Einheit freigegeben wird."],
@@ -197,6 +200,9 @@ let cur="en";
 const cols=$("cols");
 cols.innerHTML=[0,1,2,3,4,5,6].map(r=>[150,190,230].map(x=>`<use href="#w" x="${x+(r%2?0:0)}" y="${58+r*25}"/>`).join("")).join("")
  +[0,1,2,3,4,5].map(r=>[55,95].map(x=>`<use href="#w" x="${x}" y="${128+r*24}" opacity=".7"/>`).join("")+[285,325].map(x=>`<use href="#w" x="${x}" y="${108+r*26}" opacity=".7"/>`).join("")).join("");
+const EX={"en": {"rt": "Buying in Albania or North Macedonia? Extra checks", "rn": "The 10 checks above apply in all three countries. These are the main local differences. Rules change, so confirm with a licensed local lawyer.", "alt": "Albania", "mkt": "North Macedonia", "al": [["Title", "Get the ownership certificate (Certifikata e Pronësisë) from the State Cadastre Agency (ASHK) and confirm with ASHK that it matches the original on record."], ["Who can buy", "Foreigners can buy apartments, houses and commercial buildings. Foreign individuals cannot buy agricultural land: only a long lease or ownership through an Albanian company."], ["The coast", "Standalone coastal plots can be affected by shoreline public-domain and zoning rules; an apartment in a permitted building is usually simpler. Buying off-plan? Ask for ASHK's registration certificate for your contract."], ["Registration", "Sign at a notary and register at ASHK within 30 days of the contract."]], "mk": [["Title", "Get a current property list (imoten list) from the Agency for Real Estate Cadastre (AREC). The online data is for information only."], ["Who can buy", "Foreign buyers need approval from the Ministry of Justice. EU and OECD citizens generally qualify; others only where reciprocity exists."], ["Agricultural land", "Foreigners cannot own it; only a long-term lease with approvals."], ["Taxes and notary", "Expect a property sales tax of 2–4% plus notary and cadastre fees. Contracts must be notarised."]]}, "sq": {"rt": "Po blini në Shqipëri apo Maqedoni të Veriut? Kontrolle shtesë", "rn": "10 kontrollet më lart vlejnë në të tri vendet. Këto janë dallimet kryesore lokale. Rregullat ndryshojnë, prandaj konfirmojini me një avokat vendor të licencuar.", "alt": "Shqipëri", "mkt": "Maqedoni e Veriut", "al": [["Titulli", "Merrni certifikatën e pronësisë nga Agjencia Shtetërore e Kadastrës (ASHK) dhe konfirmoni në ASHK që përputhet me origjinalin në regjistër."], ["Kush mund të blejë", "Të huajt mund të blejnë apartamente, shtëpi dhe ndërtesa komerciale. Individët e huaj nuk mund të blejnë tokë bujqësore: vetëm qira afatgjatë ose pronësi përmes një shoqërie shqiptare."], ["Bregdeti", "Parcelat e veçanta në bregdet mund të preken nga rregullat e domenit publik dhe të planifikimit; apartamenti në një ndërtesë me leje zakonisht është më i thjeshtë. Banesë në ndërtim? Kërkoni certifikatën e regjistrimit të kontratës suaj në ASHK."], ["Regjistrimi", "Nënshkruani te noteri dhe regjistrojeni në ASHK brenda 30 ditëve nga kontrata."]], "mk": [["Titulli", "Merrni fletën pronësore (imoten list) të përditësuar nga Agjencia e Kadastrës së Patundshmërive. Të dhënat online janë vetëm informative."], ["Kush mund të blejë", "Blerësit e huaj kanë nevojë për miratim nga Ministria e Drejtësisë. Qytetarët e BE-së dhe OECD-së zakonisht kualifikohen; të tjerët vetëm kur ka reciprocitet."], ["Toka bujqësore", "Të huajt nuk mund ta kenë në pronësi; vetëm qira afatgjatë me miratime."], ["Taksat dhe noteri", "Llogaritni tatimin në shitjen e pronës 2–4%, plus tarifat e noterit dhe kadastrës. Kontratat duhet të noterizohen."]]}, "de": {"rt": "Kauf in Albanien oder Nordmazedonien? Zusätzliche Prüfungen", "rn": "Die 10 Prüfungen oben gelten in allen drei Ländern. Dies sind die wichtigsten lokalen Unterschiede. Regeln ändern sich, lassen Sie sie von einem zugelassenen Anwalt vor Ort bestätigen.", "alt": "Albanien", "mkt": "Nordmazedonien", "al": [["Eigentum", "Holen Sie die Eigentumsbescheinigung (Certifikata e Pronësisë) bei der staatlichen Katasteragentur (ASHK) und lassen Sie bestätigen, dass sie mit dem Original im Register übereinstimmt."], ["Wer kaufen darf", "Ausländer können Wohnungen, Häuser und Gewerbeimmobilien kaufen. Landwirtschaftliche Flächen können ausländische Privatpersonen nicht kaufen: nur langfristige Pacht oder Eigentum über eine albanische Gesellschaft."], ["Die Küste", "Einzelgrundstücke an der Küste können von Regeln zum öffentlichen Küstenstreifen und zur Raumplanung betroffen sein; eine Wohnung in einem genehmigten Gebäude ist meist einfacher. Kauf vom Plan? Verlangen Sie die Registrierungsbescheinigung Ihres Vertrags bei der ASHK."], ["Eintragung", "Beim Notar unterschreiben und innerhalb von 30 Tagen nach Vertragsschluss bei der ASHK eintragen lassen."]], "mk": [["Eigentum", "Holen Sie einen aktuellen Eigentumsauszug (Imoten list) bei der Agentur für Immobilienkataster (AREC). Die Online-Daten sind nur informativ."], ["Wer kaufen darf", "Ausländische Käufer brauchen die Genehmigung des Justizministeriums. EU- und OECD-Bürger qualifizieren sich in der Regel; andere nur bei Gegenseitigkeit."], ["Landwirtschaftliche Flächen", "Ausländer können sie nicht besitzen; nur langfristige Pacht mit Genehmigungen."], ["Steuern und Notar", "Rechnen Sie mit 2–4 % Grunderwerbsteuer plus Notar- und Katastergebühren. Verträge müssen notariell beurkundet werden."]]}};
+function renderEx(l){const e=EX[l]||EX.en;$("t-rt").textContent=e.rt;$("t-rn").textContent=e.rn;$("t-alt").textContent=e.alt;$("t-mkt").textContent=e.mkt;
+ [["xal",e.al],["xmk",e.mk]].forEach(([id,list])=>{const d=$(id);d.textContent="";list.forEach(([t,x])=>{const a=document.createElement("dt"),b=document.createElement("dd");a.textContent=t;b.textContent=x;d.append(a,b)})})}
 function render(l){
  cur=T[l]?l:"en";const t=T[cur];document.documentElement.lang=cur;
  document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===cur));
@@ -207,6 +213,7 @@ function render(l){
  const ul=$("t-plist");ul.textContent="";t.plist.forEach(s=>{const li=document.createElement("li");li.textContent=s;ul.append(li)});
  $("lang").selectedIndex={en:0,sq:1,de:2}[cur];
  $("err").textContent="";
+ renderEx(cur);
 }
 document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>{render(b.dataset.l);try{history.replaceState(null,"","#"+b.dataset.l)}catch(e){location.hash=b.dataset.l}}));
 window.addEventListener("hashchange",()=>render(location.hash.slice(1)));

@@ -135,8 +135,8 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 
 <section class="view" id="v-news"><div class="band"><div class="wrap">
  <div class="news-head">
-  <div><h2>Kosovo economy &amp; investment news</h2><p class="small" style="margin:0">Updated every weekday from credible sources: Central Bank of Kosovo, Kosovo Agency of Statistics, government, IMF, World Bank, EBRD, EU and established news outlets. Each item links to its source.</p></div>
-  <label class="small">Topic <select id="cat"><option value="">All topics</option></select></label>
+  <div><h2>Economy &amp; investment news: Kosovo, Albania, North Macedonia</h2><p class="small" style="margin:0">Updated every weekday from credible sources: the central banks and statistics agencies of Kosovo, Albania and North Macedonia, governments, IMF, World Bank, EBRD, EU and established news outlets. Each item links to its source.</p></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><label class="small">Country <select id="ctry"><option value="">All countries</option><option>Kosovo</option><option>Albania</option><option>North Macedonia</option><option>Region</option></select></label><label class="small">Topic <select id="cat"><option value="">All topics</option></select></label></div>
  </div>
  <div class="news" id="news"><div class="empty">Loading news…</div></div>
  <p class="small" id="updated"></p>
@@ -158,7 +158,7 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
   <div><h2>10 checks before you buy property in Kosovo</h2>
    <ol><li>Ownership</li><li>Mortgages and restrictions</li><li>Permits</li><li>The developer</li><li>Disputes and heirs</li><li>The contract</li><li>Payments</li><li>Inspection</li><li>Bills and taxes</li><li>Registration</li></ol>
   </div>
-  <div><p>Free, in English, Albanian and German, with a short explanation for each check.</p><a class="btn" href="checklist.html">Open the checklist</a></div>
+  <div><p>Free, in English, Albanian and German, with a short explanation for each check and extra checks for Albania and North Macedonia.</p><a class="btn" href="checklist.html">Open the checklist</a></div>
  </div>
 </div></div></section>
 
@@ -187,10 +187,10 @@ window.addEventListener("hashchange",show);show();
 let items=[];
 const fmt=d=>{const t=new Date(d+"T12:00:00Z");return isNaN(t)?d:t.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})};
 function render(){const c=$("cat").value;const box=$("news");box.textContent="";
- const list=items.filter(i=>!c||i.category===c);
+ const k=$("ctry").value;const list=items.filter(i=>(!c||i.category===c)&&(!k||(i.country||"Kosovo")===k));
  if(!list.length){const e=document.createElement("div");e.className="empty";e.textContent="No news in this topic yet.";box.append(e);return}
  list.forEach(i=>{const a=document.createElement("article");a.className="item";
-  const l=document.createElement("div");const t=document.createElement("time");t.dateTime=i.date;t.textContent=fmt(i.date);const g=document.createElement("span");g.className="tag";g.textContent=i.category||"";l.append(t,document.createElement("br"),g);
+  const l=document.createElement("div");const t=document.createElement("time");t.dateTime=i.date;t.textContent=fmt(i.date);const g=document.createElement("span");g.className="tag";g.textContent=i.category||"";const f=document.createElement("span");f.className="tag";f.textContent=i.country||"Kosovo";l.append(t,document.createElement("br"),f,document.createElement("br"),g);
   const r=document.createElement("div");const h=document.createElement("h3");h.textContent=i.headline;const s=document.createElement("p");s.textContent=i.summary;
   r.append(h,s);if(i.why){const w=document.createElement("p");w.className="w";w.textContent="Why it matters: "+i.why;r.append(w)}
   const src=document.createElement("div");src.className="src";src.append("Source: ");
@@ -200,7 +200,7 @@ fetch("data/news.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{items=(Arr
  [...new Set(items.map(i=>i.category).filter(Boolean))].sort().forEach(c=>{const o=document.createElement("option");o.value=c;o.textContent=c;$("cat").append(o)});
  if(items[0])$("updated").textContent="Latest item: "+fmt(items[0].date);render()})
  .catch(()=>{$("news").innerHTML='<div class="empty">News could not be loaded right now. Please try again later.</div>'});
-$("cat").addEventListener("change",render);
+$("cat").addEventListener("change",render);$("ctry").addEventListener("change",render);
 }
 </script>
 </body>
