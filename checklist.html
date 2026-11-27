@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kosovo Property Checklist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, trustworthy, practical — a notary's checklist written for family abroad.
+   IDEA: a property inspection sheet you tick off before signing.
+   PICTURE: a flat apartment block on a blue field with a gold check seal.
+   COLOUR and TYPE: Kosovo blue field, white sheet, gold seal accent; Red Hat Display + Text.
+   LAYOUT: blue title band with picture, language switch, numbered checks, pilot offer, sign-up form. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#0b1430);--ink:light-dark(#111a33,#eef1f8);--mute:light-dark(#4a5572,#a9b3cc);--blue:#1f3f99;--deep:#132a6b;--gold:#d4a53a;--card:light-dark(#ffffff,#13204a);--line:light-dark(#dfe3ee,#26346a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+header{background:var(--blue);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+h1{font:900 clamp(32px,5vw,50px)/1.05 "Red Hat Display",sans-serif;margin:0 0 14px;text-wrap:balance}
+h2{font:700 clamp(24px,3vw,32px)/1.1 "Red Hat Display",sans-serif;margin:0 0 12px;text-wrap:balance}
+.sub{font-size:17px;max-width:52ch;opacity:.92;margin:0}
+.langs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.langs button{font:700 15px "Red Hat Text",sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid rgba(255,255,255,.55);background:transparent;color:#fff;cursor:pointer}
+.langs button[aria-pressed=true]{background:#fff;color:var(--blue);border-color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pic svg{width:100%;height:auto;display:block}
+ol.checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.checks li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 20px 72px;position:relative}
+.checks li::before{content:counter(c);counter-increment:c;position:absolute;left:18px;top:18px;width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;font:700 17px/38px "Red Hat Display",sans-serif;text-align:center}
+ol.checks{counter-reset:c}
+.checks h3{font:700 18px/1.25 "Red Hat Display",sans-serif;margin:6px 0 6px}
+.checks p{margin:0;color:var(--mute)}
+.note{margin-top:20px;font-size:14px;color:var(--mute)}
+.pilot{background:var(--deep);color:#fff}
+.pilot .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:start}
+.pilot ul{margin:10px 0 0;padding-left:20px}
+.seal{background:var(--gold);color:#111a33;border-radius:16px;padding:22px}
+.seal strong{display:block;font:900 30px/1.1 "Red Hat Display",sans-serif;margin-bottom:6px}
+form{display:grid;gap:14px;max-width:560px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input[type=text],input[type=email],select{font:16px "Red Hat Text",sans-serif;min-height:46px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.tick{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.tick input{width:22px;height:22px;margin-top:2px;flex:none}
+.btn{font:700 16px "Red Hat Text",sans-serif;min-height:48px;padding:0 22px;border:0;border-radius:24px;background:var(--blue);color:#fff;cursor:pointer;justify-self:start}
+.err{color:#c0392b;font-size:14px;min-height:1em;margin:0}
+.result{display:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;max-width:560px}
+.result.show{display:block}
+.result a.btn{display:inline-flex;align-items:center;text-decoration:none;margin:8px 0}
+.small{font-size:14px;color:var(--mute)}
+footer{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer a{color:inherit}
+@media(max-width:760px){.hero,.pilot .grid{grid-template-columns:minmax(0,1fr)}ol.checks{grid-template-columns:minmax(0,1fr)}.pic{max-width:420px}}
+@media(prefers-reduced-motion:no-preference){.sealmark{animation:pop .6s ease-out .2s both}@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="langs" role="group" aria-label="Language">
+   <button type="button" data-l="en">English</button>
+   <button type="button" data-l="sq">Shqip</button>
+   <button type="button" data-l="de">Deutsch</button>
+  </div>
+  <div class="hero">
+   <div><h1 id="t-title"></h1><p class="sub" id="t-sub"></p></div>
+   <div class="pic" aria-hidden="true">
+    <svg viewBox="0 0 420 300">
+     <defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe6f7"/></linearGradient>
+     <g id="w"><rect width="22" height="26" rx="2" fill="#1f3f99" opacity=".85"/><rect width="22" height="6" rx="2" fill="#5d7fd6"/></g></defs>
+     <ellipse cx="200" cy="282" rx="190" ry="12" fill="#132a6b" opacity=".45"/>
+     <rect x="40" y="110" width="110" height="172" rx="4" fill="#c9d4f0"/>
+     <rect x="130" y="40" width="160" height="242" rx="4" fill="url(#g)"/>
+     <rect x="270" y="90" width="100" height="192" rx="4" fill="#c9d4f0"/>
+     <rect x="130" y="40" width="10" height="242" fill="#ffffff" opacity=".7"/>
+     <g id="cols"></g>
+     <rect x="190" y="236" width="40" height="46" rx="3" fill="#132a6b"/>
+     <g class="sealmark" style="transform-origin:330px 70px">
+      <circle cx="330" cy="70" r="44" fill="#d4a53a"/><circle cx="330" cy="70" r="34" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="4 5"/>
+      <path d="M312 71l12 12 22-26" fill="none" stroke="#132a6b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+     </g>
+    </svg>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+ <section class="band"><div class="wrap">
+  <ol class="checks" id="checks"></ol>
+  <p class="note" id="t-note"></p>
+ </div></section>
+
+ <section class="band pilot"><div class="wrap grid">
+  <div><h2 id="t-ptitle"></h2><p id="t-ptext"></p><ul id="t-plist"></ul></div>
+  <div class="seal"><strong id="t-pseal"></strong><span id="t-pseal2"></span></div>
+ </div></section>
+
+ <section class="band" id="signup"><div class="wrap">
+  <h2 id="t-ftitle"></h2>
+  <p id="t-ftext" style="max-width:60ch"></p>
+  <form id="f" novalidate>
+   <label><span id="t-lname"></span><input type="text" id="name" autocomplete="name"></label>
+   <label><span id="t-lemail"></span><input type="email" id="email" autocomplete="email" required></label>
+   <label><span id="t-llang"></span><select id="lang"><option>English</option><option>Shqip</option><option>Deutsch</option></select></label>
+   <label class="tick"><input type="checkbox" id="pilot"><span id="t-lpilot"></span></label>
+   <label class="tick"><input type="checkbox" id="consent"><span id="t-lconsent"></span></label>
+   <p class="err" id="err" role="alert"></p>
+   <button class="btn" type="submit" id="t-submit"></button>
+  </form>
+  <div class="result" id="result" aria-live="polite">
+   <p id="t-r1"></p>
+   <a class="btn" id="mail" href="#"></a>
+   <p class="small"><span id="t-r2"></span> <strong>urimbexheti@hotmail.com</strong></p>
+  </div>
+ </div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+ <p id="t-foot"></p>
+ <p><a href="index.html">Invest in Kosovo Advisory</a> · <a href="https://www.linkedin.com/groups/3712862/">LinkedIn: Invest in Kosovo</a> · urimbexheti@hotmail.com</p>
+</div></footer>
+
+<script>
+{
+const T={
+en:{title:"10 checks before you buy property in Kosovo",sub:"A free checklist for diaspora and foreign buyers, from the Invest in Kosovo LinkedIn group.",
+checks:[
+["Ownership","Get a current certificate of property rights from the municipal cadastral office and make sure the seller's name and ID match. Buying off-plan? Check who owns the land and ask for the developer–landowner agreement, because some flats are often promised to the landowner."],
+["Mortgages and restrictions","Confirm on the certificate that there is no mortgage, lien or court ban. If the developer's bank holds a mortgage, get written confirmation of how your unit will be released."],
+["Permits","Ask for the construction permit and approved plans and compare them with the real building: number of floors, footprint, your unit's area. For finished buildings, ask for the use (occupancy) permit. Floors added without a permit can block your registration for years."],
+["The developer","Look the company up at the Kosovo Business Registration Agency (ARBK): owners, age, status. Visit its finished projects and talk to people who already live there."],
+["Disputes and heirs","Many properties are shared among heirs. Every co-owner must agree and sign, in person or through a valid power of attorney. Ask a lawyer to check for court cases on the property and the seller."],
+["The contract","Sign in front of a notary. The contract should state the unit number, net area, floor, finishing standard, parking or storage, delivery date and penalties for delay."],
+["Payments","Pay by bank transfer only, never in cash, and tie instalments to construction milestones. Keep a meaningful final payment for handover and registration."],
+["Inspection","Go yourself or send someone you trust: structure, damp, insulation, windows, wiring, heating. Measure the flat; the net area is often smaller than the advertised gross area."],
+["Bills and taxes","Ask for proof that property tax, electricity, water and waste bills are paid, and move the meters into your name at handover."],
+["Registration","After the notary, register the transfer at the cadastre and get a new certificate in your name. Buying from abroad? Use a specific, limited power of attorney certified by a notary or consulate, never an open-ended one."]],
+note:"This checklist is general information, not legal advice. Always work with a licensed lawyer and notary in Kosovo.",
+ptitle:"Pilot property checks: 3 places",ptext:"For group members buying in Kosovo, especially from abroad. You get an independent review of the property before you pay:",
+plist:["Ownership, encumbrance and permit documents reviewed with a licensed lawyer","Background check on the developer or seller","On-site inspection with photos","A short written report in English, Albanian or German"],
+pseal:"Reduced pilot fee",pseal2:"In exchange for an honest testimonial after the check. Tick the box in the form below to apply.",
+ftitle:"Get the checklist by email",ftext:"Leave your details and you will receive this checklist by email, plus occasional updates for investors in Kosovo.",
+lname:"Name",lemail:"Email",llang:"Preferred language",lpilot:"I'm interested in one of the 3 pilot property checks.",lconsent:"I agree to be contacted by email about this guide and related services. I can unsubscribe at any time.",
+submit:"Request the checklist",eEmail:"Please enter a valid email address.",eConsent:"Please tick the consent box.",
+r1:"Almost done. Tap the button to send your request from your email app.",mail:"Send my request",r2:"If nothing opens, email your details to",
+foot:"Published by the Invest in Kosovo LinkedIn group (since 2010). Your details are used only to reply to you and send updates you asked for."},
+sq:{title:"10 kontrolle para se të blini pronë në Kosovë",sub:"Listë kontrolli falas për diasporën dhe blerësit e huaj, nga grupi Invest in Kosovo në LinkedIn.",
+checks:[
+["Pronësia","Merrni certifikatën e përditësuar të të drejtave pronësore nga zyra kadastrale komunale dhe sigurohuni që emri dhe letërnjoftimi i shitësit përputhen. Po blini banesë në ndërtim? Kontrolloni kush e ka pronësinë e tokës dhe kërkoni marrëveshjen mes ndërtuesit dhe pronarit të tokës, sepse një pjesë e banesave shpesh i takon pronarit të tokës."],
+["Hipotekat dhe ndalesat","Verifikoni në certifikatë që nuk ka hipotekë, barrë apo ndalesë gjyqësore. Nëse banka e ndërtuesit ka hipotekë, kërkoni konfirmim me shkrim se si do të lirohet njësia juaj."],
+["Lejet","Kërkoni lejen e ndërtimit dhe projektin e aprovuar dhe krahasojini me ndërtesën reale: numrin e kateve, gabaritin, sipërfaqen e banesës suaj. Për ndërtesat e përfunduara, kërkoni lejen e përdorimit. Katet e shtuara pa leje mund ta bllokojnë regjistrimin tuaj për vite."],
+["Ndërtuesi","Kontrolloni kompaninë në Agjencinë e Regjistrimit të Bizneseve të Kosovës (ARBK): pronarët, vjetërsinë, statusin. Vizitoni projektet e përfunduara dhe flisni me banorët."],
+["Kontestet dhe trashëgimtarët","Shumë prona janë në bashkëpronësi të trashëgimtarëve. Çdo bashkëpronar duhet të pajtohet dhe të nënshkruajë, personalisht ose me autorizim të vlefshëm. Kërkoni nga një avokat të kontrollojë për raste gjyqësore për pronën dhe shitësin."],
+["Kontrata","Nënshkruani para noterit. Kontrata duhet të përmbajë numrin e njësisë, sipërfaqen neto, katin, standardin e përfundimit, parkingun ose depon, afatin e dorëzimit dhe penalet për vonesë."],
+["Pagesat","Paguani vetëm me transfer bankar, kurrë me para në dorë, dhe lidhni këstet me fazat e ndërtimit. Mbani një pagesë të fundit të konsiderueshme për dorëzimin dhe regjistrimin."],
+["Inspektimi","Shkoni vetë ose dërgoni dikë të besuar: strukturën, lagështinë, izolimin, dritaret, instalimet elektrike, ngrohjen. Mateni banesën; sipërfaqja neto shpesh është më e vogël se sipërfaqja bruto e reklamuar."],
+["Faturat dhe tatimet","Kërkoni dëshmi se tatimi në pronë, rryma, uji dhe mbeturinat janë paguar, dhe kaloni njehsorët në emrin tuaj në dorëzim."],
+["Regjistrimi","Pas noterit, regjistroni bartjen në kadastër dhe merrni certifikatë të re në emrin tuaj. Jeni jashtë vendit? Përdorni autorizim specifik dhe të kufizuar, të vërtetuar te noteri ose në konsullatë, kurrë autorizim të përgjithshëm."]],
+note:"Kjo listë është informacion i përgjithshëm, jo këshillë juridike. Gjithmonë punoni me avokat dhe noter të licencuar në Kosovë.",
+ptitle:"Kontrolle pilot të pronës: 3 vende",ptext:"Për anëtarët e grupit që blejnë në Kosovë, sidomos nga jashtë. Merrni një vlerësim të pavarur të pronës para se të paguani:",
+plist:["Dokumentet e pronësisë, barrëve dhe lejeve të shqyrtuara me avokat të licencuar","Kontroll i prapavijës së ndërtuesit ose shitësit","Inspektim në vend me fotografi","Raport i shkurtër me shkrim në shqip, anglisht ose gjermanisht"],
+pseal:"Çmim i reduktuar pilot",pseal2:"Në këmbim të një vlerësimi të sinqertë pas kontrollit. Shënoni kutinë në formularin më poshtë për të aplikuar.",
+ftitle:"Merrni listën me email",ftext:"Lini të dhënat tuaja dhe do ta merrni këtë listë me email, si dhe njoftime të herëpashershme për investitorët në Kosovë.",
+lname:"Emri",lemail:"Email",llang:"Gjuha e preferuar",lpilot:"Jam i interesuar për një nga 3 kontrollet pilot të pronës.",lconsent:"Pajtohem të kontaktohem me email për këtë udhëzues dhe shërbime të ngjashme. Mund të çregjistrohem në çdo kohë.",
+submit:"Kërko listën",eEmail:"Ju lutem shkruani një adresë email të vlefshme.",eConsent:"Ju lutem shënoni kutinë e pëlqimit.",
+r1:"Pothuajse gati. Shtypni butonin për ta dërguar kërkesën nga aplikacioni juaj i emailit.",mail:"Dërgo kërkesën",r2:"Nëse nuk hapet asgjë, dërgoni të dhënat tuaja në",
+foot:"Publikuar nga grupi Invest in Kosovo në LinkedIn (që nga 2010). Të dhënat tuaja përdoren vetëm për t'ju përgjigjur dhe për njoftimet që keni kërkuar."},
+de:{title:"10 Prüfungen vor dem Immobilienkauf im Kosovo",sub:"Eine kostenlose Checkliste für die Diaspora und ausländische Käufer, aus der LinkedIn-Gruppe Invest in Kosovo.",
+checks:[
+["Eigentum","Holen Sie ein aktuelles Zertifikat über die Eigentumsrechte beim kommunalen Katasteramt ein und prüfen Sie, ob Name und Ausweis des Verkäufers übereinstimmen. Kauf vom Plan? Prüfen Sie, wem das Grundstück gehört, und verlangen Sie den Vertrag zwischen Bauträger und Grundstückseigentümer, denn ein Teil der Wohnungen ist oft dem Grundstückseigentümer zugesagt."],
+["Hypotheken und Beschränkungen","Prüfen Sie anhand des Zertifikats, dass keine Hypothek, Belastung oder gerichtliche Sperre eingetragen ist. Hat die Bank des Bauträgers eine Hypothek, lassen Sie sich schriftlich bestätigen, wie Ihre Einheit freigegeben wird."],
+["Genehmigungen","Verlangen Sie die Baugenehmigung und die genehmigten Pläne und vergleichen Sie sie mit dem tatsächlichen Gebäude: Stockwerke, Grundfläche, Fläche Ihrer Wohnung. Bei fertigen Gebäuden: die Nutzungsgenehmigung. Ohne Genehmigung aufgestockte Etagen können Ihre Eintragung jahrelang blockieren."],
+["Der Bauträger","Prüfen Sie die Firma bei der Kosovarischen Agentur für Unternehmensregistrierung (ARBK): Eigentümer, Alter, Status. Besichtigen Sie fertige Projekte und sprechen Sie mit Bewohnern."],
+["Streitigkeiten und Erben","Viele Immobilien gehören mehreren Erben gemeinsam. Jeder Miteigentümer muss zustimmen und unterschreiben, persönlich oder mit gültiger Vollmacht. Lassen Sie einen Anwalt Gerichtsverfahren zu Immobilie und Verkäufer prüfen."],
+["Der Vertrag","Unterschreiben Sie vor einem Notar. Der Vertrag sollte Wohnungsnummer, Nettofläche, Etage, Ausstattungsstandard, Stellplatz oder Abstellraum, Übergabetermin und Vertragsstrafen bei Verzug enthalten."],
+["Zahlungen","Zahlen Sie nur per Banküberweisung, nie bar, und koppeln Sie Raten an den Baufortschritt. Halten Sie eine nennenswerte Schlusszahlung bis zur Übergabe und Eintragung zurück."],
+["Besichtigung","Gehen Sie selbst hin oder schicken Sie eine Vertrauensperson: Statik, Feuchtigkeit, Dämmung, Fenster, Elektrik, Heizung. Messen Sie die Wohnung nach; die Nettofläche ist oft kleiner als die beworbene Bruttofläche."],
+["Rechnungen und Steuern","Lassen Sie sich nachweisen, dass Grundsteuer, Strom, Wasser und Müll bezahlt sind, und lassen Sie die Zähler bei der Übergabe auf Ihren Namen umschreiben."],
+["Eintragung","Lassen Sie nach dem Notartermin die Übertragung im Kataster eintragen und holen Sie ein neues Zertifikat auf Ihren Namen. Kauf aus dem Ausland? Nutzen Sie eine konkrete, begrenzte Vollmacht, beglaubigt vom Notar oder Konsulat, nie eine Generalvollmacht."]],
+note:"Diese Checkliste ist eine allgemeine Information und keine Rechtsberatung. Arbeiten Sie immer mit einem zugelassenen Anwalt und Notar im Kosovo.",
+ptitle:"Pilot-Immobilienprüfungen: 3 Plätze",ptext:"Für Gruppenmitglieder, die im Kosovo kaufen, besonders aus dem Ausland. Sie erhalten eine unabhängige Prüfung der Immobilie, bevor Sie zahlen:",
+plist:["Eigentums-, Belastungs- und Genehmigungsunterlagen, geprüft mit einem zugelassenen Anwalt","Hintergrundprüfung des Bauträgers oder Verkäufers","Besichtigung vor Ort mit Fotos","Ein kurzer schriftlicher Bericht auf Deutsch, Englisch oder Albanisch"],
+pseal:"Reduzierter Pilotpreis",pseal2:"Im Gegenzug für ein ehrliches Feedback nach der Prüfung. Kreuzen Sie unten im Formular das Kästchen an, um sich zu bewerben.",
+ftitle:"Checkliste per E-Mail erhalten",ftext:"Hinterlassen Sie Ihre Daten und Sie erhalten diese Checkliste per E-Mail sowie gelegentliche Neuigkeiten für Investoren im Kosovo.",
+lname:"Name",lemail:"E-Mail",llang:"Bevorzugte Sprache",lpilot:"Ich interessiere mich für eine der 3 Pilot-Immobilienprüfungen.",lconsent:"Ich bin einverstanden, per E-Mail zu diesem Leitfaden und verwandten Leistungen kontaktiert zu werden. Ich kann mich jederzeit abmelden.",
+submit:"Checkliste anfordern",eEmail:"Bitte geben Sie eine gültige E-Mail-Adresse ein.",eConsent:"Bitte bestätigen Sie die Einwilligung.",
+r1:"Fast geschafft. Tippen Sie auf die Schaltfläche, um Ihre Anfrage aus Ihrer E-Mail-App zu senden.",mail:"Anfrage senden",r2:"Wenn sich nichts öffnet, senden Sie Ihre Daten an",
+foot:"Herausgegeben von der LinkedIn-Gruppe Invest in Kosovo (seit 2010). Ihre Daten werden nur verwendet, um Ihnen zu antworten und gewünschte Neuigkeiten zu senden."}};
+const $=id=>document.getElementById(id);
+let cur="en";
+const cols=$("cols");
+cols.innerHTML=[0,1,2,3,4,5,6].map(r=>[150,190,230].map(x=>`<use href="#w" x="${x+(r%2?0:0)}" y="${58+r*25}"/>`).join("")).join("")
+ +[0,1,2,3,4,5].map(r=>[55,95].map(x=>`<use href="#w" x="${x}" y="${128+r*24}" opacity=".7"/>`).join("")+[285,325].map(x=>`<use href="#w" x="${x}" y="${108+r*26}" opacity=".7"/>`).join("")).join("");
+function render(l){
+ cur=T[l]?l:"en";const t=T[cur];document.documentElement.lang=cur;
+ document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===cur));
+ ["title","sub","note","ptitle","ptext","pseal","pseal2","ftitle","ftext","lname","lemail","llang","lpilot","lconsent","submit","r1","r2","foot"].forEach(k=>{$("t-"+k).textContent=t[k]});
+ $("mail").textContent=t.mail;
+ const ol=$("checks");ol.textContent="";
+ t.checks.forEach(([h,p])=>{const li=document.createElement("li"),a=document.createElement("h3"),b=document.createElement("p");a.textContent=h;b.textContent=p;li.append(a,b);ol.append(li)});
+ const ul=$("t-plist");ul.textContent="";t.plist.forEach(s=>{const li=document.createElement("li");li.textContent=s;ul.append(li)});
+ $("lang").selectedIndex={en:0,sq:1,de:2}[cur];
+ $("err").textContent="";
+}
+document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>{render(b.dataset.l);try{history.replaceState(null,"","#"+b.dataset.l)}catch(e){location.hash=b.dataset.l}}));
+window.addEventListener("hashchange",()=>render(location.hash.slice(1)));
+$("f").addEventListener("submit",e=>{
+ e.preventDefault();const t=T[cur];const em=$("email").value.trim();
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){$("err").textContent=t.eEmail;return}
+ if(!$("consent").checked){$("err").textContent=t.eConsent;return}
+ $("err").textContent="";
+ const body=`Name: ${$("name").value.trim()}\nEmail: ${em}\nLanguage: ${$("lang").value}\nPilot property check: ${$("pilot").checked?"YES":"no"}\nConsent to email contact: yes`;
+ const subj=($("pilot").checked?"Pilot check + ":"")+"Kosovo property checklist request";
+ $("mail").href="mailto:urimbexheti@hotmail.com?subject="+encodeURIComponent(subj)+"&body="+encodeURIComponent(body);
+ $("result").classList.add("show");$("result").scrollIntoView({behavior:"smooth",block:"nearest"});
+});
+render(location.hash.slice(1)||"en");
+}
+</script>
+</body>
+</html>

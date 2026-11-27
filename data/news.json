@@ -1,0 +1,51 @@
+[
+ {
+  "id": "trade-jan-oct-2026-deficit-2026-11-08",
+  "date": "2026-11-08",
+  "category": "Trade",
+  "headline": "Kosovo's trade deficit widens to €5.34 billion in the first ten months of 2026",
+  "summary": "Kosovo imported more than €6.3 billion of goods between January and October 2026 against €960 million of exports, according to Kosovo Customs, leaving a deficit of €5.34 billion versus €5.04 billion a year earlier. China overtook Germany as the largest source of imports, while Albania remained the top export market at €182 million, up from €130.7 million.",
+  "why": "The gap shows how much of Kosovo's demand is still met by imports, which keeps import substitution and export-oriented manufacturing on investors' radar. Rising exports to Albania point to a growing regional market for Kosovo producers.",
+  "sources": [
+   {
+    "name": "Kosovo Online (Kosovo Customs data)",
+    "url": "https://www.kosovo-online.com/en/news/business/albania-kosovos-top-export-destination-china-its-largest-source-imports-8-11-2026"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "world-bank-cpsd-kosovo-2026-10-29",
+  "date": "2026-10-29",
+  "category": "Investment climate",
+  "headline": "World Bank Group: reforms could unlock $1.2–1.5 billion of private investment in Kosovo",
+  "summary": "The World Bank Group's new Country Private Sector Diagnostic for Kosovo, released on 29 October 2026, estimates that targeted reforms could attract US$1.2–1.5 billion in private investment and create 61,000–87,000 direct and indirect jobs over 5 to 10 years. The report argues the economy needs to broaden its productive base beyond reliance on the diaspora.",
+  "why": "The diagnostic is a roadmap for which sectors and policy barriers matter most to private investors. Whether the reforms are adopted depends on the government's ability to act amid the ongoing political deadlock.",
+  "sources": [
+   {
+    "name": "IFC / World Bank Group",
+    "url": "https://www.ifc.org/content/dam/ifc/doc/2026/kosovo-private-sector-diagnostic-summary-en.pdf"
+   },
+   {
+    "name": "fundsforNGOs News",
+    "url": "https://news.fundsforngos.org/?p=120543"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "imf-article-iv-kosovo-2026-04-01",
+  "date": "2026-04-01",
+  "category": "Macro",
+  "headline": "IMF concludes 2026 review of Kosovo: activity moderates as inflation rises",
+  "summary": "The IMF Executive Board concluded its 2026 Article IV consultation with Kosovo, noting that economic activity moderated amid political uncertainty while headline inflation reached about 5.75% in January 2026, driven mainly by food prices. The Fund advised recalibrating fiscal policy to avoid a fiscal expansion in 2026.",
+  "why": "Higher inflation raises costs for businesses and households, and fiscal discipline affects public investment plans. Public debt remains low by regional standards, which is a buffer for investors.",
+  "sources": [
+   {
+    "name": "IMF",
+    "url": "https://www.imf.org/en/news/articles/2026/04/01/pr-26101-kosovo-imf-executive-board-concludes-2026-art-iv-consult"
+   }
+  ],
+  "linkedin": "posted"
+ }
+]
