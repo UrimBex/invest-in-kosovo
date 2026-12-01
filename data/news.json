@@ -1,5 +1,89 @@
 [
  {
+  "id": "north-macedonia-banking-household-lending-limits-2026-12-01",
+  "date": "2026-12-01",
+  "country": "North Macedonia",
+  "category": "Banking & finance",
+  "headline": "North Macedonia tightens household loan limits from 1 December, cutting repayment cap to 45%",
+  "summary": "From 1 December 2026, the National Bank of North Macedonia lowers the cap on borrowers' total monthly loan repayments to 45% of income for denar loans (from 50%) and 40% for loans with a foreign-currency component (from 45%). Maximum terms also shorten, to 25 years from 30 for housing loans on a second or further home and to 15 years from 20 for mortgage-backed consumer loans, while first-time buyers of a primary home keep the old limits.",
+  "why": "The change reduces how much households, including diaspora-linked buyers of second homes, can borrow on the same income, after household lending grew 12.2% and housing loans 16.6% year on year in the first half of 2026. How strongly it cools apartment demand and prices is not yet clear, and existing loans are not affected.",
+  "sources": [
+   {
+    "name": "Racin.mk",
+    "url": "https://racin.mk/ekonomija/od-denes-pomal-kredit-za-istata-plata-shto-se-menuva-vo-bankite/"
+   },
+   {
+    "name": "Publikum.mk",
+    "url": "https://www.publikum.mk/nb-strogi-pravila-za-krediti/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-macro-imf-article-iv-2026-11-20",
+  "date": "2026-11-20",
+  "country": "Albania",
+  "category": "Macro",
+  "headline": "IMF expects Albania's growth to ease to 3.5% in 2026 as inflation climbs to 3.4%",
+  "summary": "An IMF staff mission that visited Albania from 2 to 20 November projects growth of 3.5% in 2026, below the 3.7% recorded in 2025 and in the first half of 2026, with growth converging towards a potential of about 3.2% from 2027. Inflation rose to 3.4% in October from 2.5% before the Middle East war, and the IMF urged extra 2027 budget measures worth 0.3% of GDP and a gradual tightening of monetary policy towards the 3% target.",
+  "why": "Investors, lenders and property buyers in Albania face the prospect of slower growth and possibly higher borrowing costs if the Bank of Albania follows the advice to tighten. The IMF also questioned the permanent VAT cut on food and the abolition of the circulation tax, so the 2027 tax mix remains uncertain.",
+  "sources": [
+   {
+    "name": "IMF",
+    "url": "https://www.imf.org/en/news/articles/2026/11/20/mcs112026-albania-staff-concluding-statement-of-the-2026-article-iv-mission"
+   },
+   {
+    "name": "Albanian Daily News",
+    "url": "https://albaniandailynews.com/news/imf-warns-of-slower-growth"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "kosovo-policy-budget-2027-first-reading-2026-11-20",
+  "date": "2026-11-20",
+  "country": "Kosovo",
+  "category": "Policy & regulation",
+  "headline": "Kosovo Assembly backs €4.27bn 2027 budget in first reading, with €1bn+ for capital projects",
+  "summary": "Kosovo's Assembly approved the €4.27 billion draft budget for 2027 in principle on 19 November with 61 votes, after the government adopted it on 2 November, two days past the legal deadline. The plan puts capital investment above €1 billion for the first time, raises the public wage coefficient from €110 to €120 from July 2027, adds a 13th-month salary and increases child benefits by 25% from January.",
+  "why": "Construction firms and suppliers stand to benefit from road and water projects such as the Prishtina ring road, while higher public wages and transfers support household spending. The budget still needs final approval, and the opposition questions whether higher spending will translate into growth.",
+  "sources": [
+   {
+    "name": "Euronews Albania",
+    "url": "https://euronews.al/en/e4-27-billion-kosovo-government-approves-2027-budget/"
+   },
+   {
+    "name": "inAlbania (RTSH)",
+    "url": "https://www.inalbania.info/kosovas-assembly-approves-e4-27-billion-draft-budget-for-2027/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "kosovo-energy-emergency-measures-60-days-2026-11-20",
+  "date": "2026-11-20",
+  "country": "Kosovo",
+  "category": "Energy",
+  "headline": "Kosovo approves 60-day energy emergency, directing Ujman hydro output to regulated customers",
+  "summary": "Kosovo's Assembly endorsed the government's emergency measures for the electricity sector on 20 November with 61 votes, keeping them in force for 60 days. The measures require the Ibër-Lepenci enterprise to supply power from the Ujman hydropower plant to universal-service customers, set up an Emergency Technical Committee and require power savings in public institutions.",
+  "why": "Businesses and households face a winter in which supply depends mainly on KEK plant performance and the weather, though officials say interconnection capacity with neighbours has risen by about 350 MW. How the measures interact with market liberalisation and the new energy regulator law, approved in principle the same night, remains unclear.",
+  "sources": [
+   {
+    "name": "SeeNews",
+    "url": "https://seenews.com/news/kosovo-parl-approves-energy-emergency-measures-1305336"
+   },
+   {
+    "name": "Albeu.com",
+    "url": "https://albeu.com/english/emergency-energy-measures-approved-in-assembly-in-force-for-two-months/1108474/"
+   },
+   {
+    "name": "Albeu.com (KosovaPress)",
+    "url": "https://albeu.com/english/how-secure-will-the-electricity-supply-in-kosovo-be-during-this-winter/1109862/"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
   "id": "trade-jan-oct-2026-deficit-2026-11-08",
   "date": "2026-11-08",
   "category": "Trade",
