@@ -132,6 +132,29 @@
   "linkedin": "skip"
  },
  {
+  "id": "albania-investment-climate-priority-projects-list-2026-12-01",
+  "date": "2026-12-01",
+  "country": "Albania",
+  "category": "Investment climate",
+  "headline": "Albania revises its 2027–2029 priority investment list to 120 projects; Skavica (€800m) and Durrës–Prishtina railway (€750m) remain the costliest",
+  "why": "The list shows which large public works Albania plans to fund or tender in the next three years, which matters for contractors, suppliers and lenders, and the Durrës–Prishtina line would give Kosovo rail access to the Adriatic. The values are indicative estimates, not financed or tendered amounts. The revision adopted by the Council of Ministers on 20 November raised the list's value by about €164m net, mainly through a new €144.5m Tirana water-supply project.",
+  "sources": [
+   {
+    "name": "Ekofin",
+    "url": "https://ekofin.al/qeveria-rishikon-investimet-prioritare-2027-2029-lista-zgjerohet-me-164-milione-euro/"
+   },
+   {
+    "name": "Top Channel",
+    "url": "https://top-channel.tv/2026/03/24/shqiperia-2030-si-ndahet-torta-e-114-projekteve-me-7-38-miliarde-euro-infrastruktura-merr-pjesen-me-te-madhe/"
+   },
+   {
+    "name": "RTSH",
+    "url": "https://rtsh.al/shqiperia-2030-zbardhet-plani-miliarda-euro-per-114-projektet-e-investimeve-infrastruktura-merr-pjesen-e-luanit-nga-buxheti/"
+   }
+  ],
+  "linkedin": "posted"
+ },
+ {
   "id": "albania-policy-2027-budget-vat-dividend-tax-2026-11-27",
   "date": "2026-11-27",
   "country": "Albania",
