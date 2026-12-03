@@ -1,5 +1,61 @@
 [
  {
+  "id": "kosovo-energy-plant-upgrades-vs-imports-2026-12-02",
+  "date": "2026-12-02",
+  "country": "Kosovo",
+  "category": "Energy",
+  "headline": "Kosovo cites €500m in power plant upgrades, but paid over €1bn for electricity imports since 2021",
+  "summary": "A government report on its 2021–2026 record says about €500 million went into modernising KEK's coal-fired plants and a solar park, while Kosovo spent more than €1 billion on imported electricity over the same period. Domestic output fell to 5,298 GWh in 2025, covering roughly 76% of demand, and on 30 November supplier KESCO said imports were again covering the gap as prices rose.",
+  "why": "Power costs and supply reliability matter for manufacturers, other energy-intensive businesses and households, and import bills weigh on KEK and public finances. It is unclear how much of the €500 million has actually been spent rather than tied to projects still under way or at tender, and works at Kosova B are expected to cause outages through 2027.",
+  "sources": [
+   {
+    "name": "Periskopi",
+    "url": "https://periskopi.com/sq/2026/12/gjysme-miliardi-euro-investime-kosova-ende-varet-importi-rrymes"
+   },
+   {
+    "name": "Telegrafi",
+    "url": "https://telegrafi.com/gjysme-miliardi-euro-investime-por-kosova-ende-varet-nga-importi-i-rrymes/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "north-macedonia-investment-climate-fdi-nine-months-2026-12-02",
+  "date": "2026-12-02",
+  "country": "North Macedonia",
+  "category": "Investment climate",
+  "headline": "North Macedonia's net FDI rises 38% to €196.9m in January–September 2026",
+  "summary": "Preliminary central bank data show net foreign direct investment of €196.9 million in the first nine months of 2026, up €54 million or 37.8% from €142.9 million a year earlier. Opposition SDSM leader Venko Filipče, citing central bank figures, said the third quarter alone saw a net outflow of about €90.5 million after an inflow of roughly €50 million in Q2, and the governing VMRO-DPMNE rejected his criticism.",
+  "why": "Net FDI combines new equity, reinvested profits and intercompany loans, so it shows how much foreign-owned companies are putting into the country after withdrawals. The 2026 figures are preliminary and may be revised, and quarterly swings can reflect loan repayments between related companies rather than new projects.",
+  "sources": [
+   {
+    "name": "Skopjeinfo",
+    "url": "https://www.skopjeinfo.mk/stranskite-investicii-vo-makedonija-porasnale-za-38-otsto-za-devet-meseci"
+   },
+   {
+    "name": "360 Stepeni",
+    "url": "https://360stepeni.mk/filipche-vo-tretiot-kvartal-od-2026-godina-e-zabelezhan-odliv-na-90-5-milioni-evra-stranski-investitsii/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-macro-economic-sentiment-november-2026-12-02",
+  "date": "2026-12-02",
+  "country": "Albania",
+  "category": "Macro",
+  "headline": "Albania's economic sentiment edges up 0.6 points in November as trade confidence jumps",
+  "summary": "The Bank of Albania's November survey shows the economic sentiment indicator up 0.6 points on the month and about 9 points above its historical average, led by a 4.5-point rise in trade confidence, with services up 2.1 and industry up 1.6 points. Construction was the only sector where confidence fell, by 3.8 points, while consumer confidence slipped about 3 points on weaker views of household finances and major purchases.",
+  "why": "The survey gives retailers, developers and investors an early read on business and household mood at year-end, and the drop among builders is relevant for the real estate market. Survey balances can move sharply from month to month, so a single reading does not establish a trend.",
+  "sources": [
+   {
+    "name": "Euronews Albania",
+    "url": "https://euronews.al/rritet-treguesi-i-besimit-te-bizneseve-ne-ekonomi-konsumatoret-me-pesimiste/"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
   "id": "kosovo-eu-growth-plan-funds-deadline-2026-12-01",
   "date": "2026-12-01",
   "country": "Kosovo",
