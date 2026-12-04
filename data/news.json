@@ -1,5 +1,65 @@
 [
  {
+  "id": "kosovo-energy-kostt-load-limits-substations-2026-12-03",
+  "date": "2026-12-03",
+  "country": "Kosovo",
+  "category": "Energy",
+  "headline": "Kosovo grid operator KOSTT caps load at four substations in Prizren, Ferizaj and Lipjan",
+  "summary": "On 3 December KOSTT imposed temporary load limits totalling about 19 MW at four transmission substations: roughly 5 MW each at Prizreni 1 and Ferizaji 1, about 6 MW at Lipjan and about 3 MW at Ferizaji 3. The operator said the step was needed to keep the power system operating safely and gave no end date, saying limits will be lifted once the full load can be carried securely.",
+  "why": "Businesses and households served by these substations face a higher risk of supply cuts during the winter peak, adding to the pressure from Kosovo's 60-day energy emergency and reliance on imports. KOSTT did not say how long the limits will last or whether other substations could be affected.",
+  "sources": [
+   {
+    "name": "Zëri",
+    "url": "https://zeri.info/ekonomia/situata-me-energjine-elektrike-kostt-vendos-kufizime-te-perkohshme-te-ngarkeses-ne-kater-nenstacione/"
+   },
+   {
+    "name": "Ekonomia Online",
+    "url": "https://ekonomiaonline.com/situata-me-energjine-elektrike-kostt-vendos-kufizime-te-perkohshme-te-ngarkeses-ne-kater-nenstacione/"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
+  "id": "albania-banking-euro-record-low-lek-2026-12-03",
+  "date": "2026-12-03",
+  "country": "Albania",
+  "category": "Banking & finance",
+  "headline": "Euro falls to record low of 89.6 lek in Albania's official rate, down about 7% in a year",
+  "summary": "The Bank of Albania's official rate on 3 December set the euro at 89.60 lek and the US dollar at 82.72 lek, the weakest euro level on record. Lapsi.al reports the euro is about 7.2% lower year on year, as the central bank bought around €664 million on the domestic market in the first half of 2026 while tourism income and FDI inflows rose strongly.",
+  "why": "A stronger lek cuts the value of euro remittances and savings for families and diaspora, raises lek costs for euro-earning exporters and tourism businesses, and makes euro-priced property cheaper in lek terms for local buyers. It is unclear how long the appreciation will continue or how the Bank of Albania will respond.",
+  "sources": [
+   {
+    "name": "Bank of Albania – official exchange rate",
+    "url": "https://www.bankofalbania.org/Tregjet/Kursi_zyrtar_i_kembimit/"
+   },
+   {
+    "name": "Lapsi.al",
+    "url": "https://lapsi.al/euro-kap-nje-minimum-te-ri-i1099482"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "north-macedonia-macro-industrial-production-october-2026-12-01",
+  "date": "2026-12-01",
+  "country": "North Macedonia",
+  "category": "Macro",
+  "headline": "North Macedonia's industrial output rises 1% in October; up 0.9% in January–October",
+  "summary": "State Statistical Office data show industrial production grew 1% year on year in October 2026, with manufacturing up 1.9% while mining fell 7% and energy supply was nearly flat. Output rose 0.9% over January–October, as gains in non-metallic minerals, food, furniture and vehicles offset declines in coal, clothing, textiles and pharmaceuticals.",
+  "why": "The figures point to weak but positive industrial momentum, with export-oriented car-parts producers growing while labour-intensive sectors such as clothing and textiles keep shrinking, which matters for investors and jobs in those industries. Part of the strongest growth reflects low comparison bases, so it is uncertain whether the gains will last.",
+  "sources": [
+   {
+    "name": "MIA",
+    "url": "https://mia.mk/story/%D0%B8%D0%BD%D0%B4%D1%83%D1%81%D1%82%D1%80%D0%B8%D1%81%D0%BA%D0%BE%D1%82%D0%BE-%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%B2%D0%BE-%D0%BE%D0%BA%D1%82%D0%BE%D0%BC%D0%B2%D1%80%D0%B8-%D0%BD%D0%B0-%D0%B3%D0%BE%D0%B4%D0%B8%D1%88%D0%BD%D0%BE-%D0%BD%D0%B8%D0%B2%D0%BE-%D0%B7%D0%B3%D0%BE%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D0%BE-%D0%B7%D0%B0-%D0%B5%D0%B4%D0%B5%D0%BD-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%BD%D1%82"
+   },
+   {
+    "name": "Racin.mk",
+    "url": "https://racin.mk/ekonomija/proizvodstvoto-na-obleka-padnalo-za-12-proczenti-na-jaglen-za-32-proczenti/"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
   "id": "kosovo-energy-plant-upgrades-vs-imports-2026-12-02",
   "date": "2026-12-02",
   "country": "Kosovo",
