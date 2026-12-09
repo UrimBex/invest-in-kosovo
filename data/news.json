@@ -1,5 +1,89 @@
 [
  {
+  "id": "kosovo-banking-bank-profit-jan-oct-169m-2026-12-08",
+  "date": "2026-12-08",
+  "country": "Kosovo",
+  "category": "Banking & finance",
+  "headline": "Kosovo banks' net profit rises 11% to €169.9m in January–October 2026",
+  "summary": "Kosovo's ten commercial banks earned €169.9m in net profit in the first ten months of 2026, up 11% from about €153m a year earlier, according to Central Bank of Kosovo data. Lending grew to €7.46bn by end-October from €6.50bn a year before, deposits reached €8.38bn, and interest income rose to €409.5m.",
+  "why": "Strong credit growth shows banks are still expanding lending to households and businesses, while the average rate on new loans edged up to about 7% and new-deposit rates eased to about 3.1%. How long margins and credit demand hold up depends on euro-area rates and Kosovo's domestic economic and political situation.",
+  "sources": [
+   {
+    "name": "Epoka e Re",
+    "url": "https://www.epokaere.com/rritet-fitimi-i-bankave-komerciale-kaq-milione-euro-eshte-profiti-neto/"
+   },
+   {
+    "name": "SeeNews",
+    "url": "https://seenews.com/news/kosovo-banks-total-net-profit-up-11-percent-yy-in-jan-oct-1305625"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "north-macedonia-macro-q3-gdp-3-7-2026-12-07",
+  "date": "2026-12-07",
+  "country": "North Macedonia",
+  "category": "Macro",
+  "headline": "North Macedonia's GDP grows 3.7% in Q3 2026, slowing from 4.3% in Q2",
+  "summary": "North Macedonia's economy grew 3.7% year on year in the third quarter of 2026, according to State Statistical Office data, down from 4.3% in the second quarter. Financial and insurance services grew fastest at 7.7%, followed by trade, transport and hospitality at 7.6%, while final consumption rose 6.9% in nominal terms.",
+  "why": "Growth remains close to the central bank's 3.8% forecast for 2026, which supports demand for retail, services and lending businesses. The full breakdown of investment and exports was not reported, and the outlook still depends on energy prices and demand in the euro area.",
+  "sources": [
+   {
+    "name": "MIA",
+    "url": "https://mia.mk/story/%D1%80%D0%B0%D1%81%D1%82-%D0%BD%D0%B0-%D0%B1%D0%B4%D0%BF-%D0%BE%D0%B4-37-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%BD%D1%82%D0%B8-%D0%B2%D0%BE-%D1%82%D1%80%D0%B5%D1%82%D0%B8%D0%BE%D1%82-%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB"
+   },
+   {
+    "name": "Nova Makedonija",
+    "url": "https://novamakedonija.com.mk/ekonomija/bdp-porasna-za-37-procenti-finansiskiot-sektor-so-najgolem-rast-vo-tretiot-kvartal/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-banking-ipsa-instant-payments-launch-2026-12-03",
+  "date": "2026-12-03",
+  "country": "Albania",
+  "category": "Banking & finance",
+  "headline": "Albania launches 24/7 instant payments system; about 22,000 transfers on day one",
+  "summary": "The Bank of Albania launched IPSA, an instant payment system that settles domestic transfers in lek and euro within seconds at any hour, including weekends and holidays; about 22,000 payments worth 1.3bn lek went through on the first day. The platform uses the same technology as the Eurosystem's TIPS and follows Albania's entry into the SEPA euro payments area in October 2025, which ECB President Christine Lagarde welcomed.",
+  "why": "Businesses, retailers and diaspora families gain faster domestic payments, and Bank of Albania and World Bank studies estimate a wider shift away from cash could save up to 1.5% of GDP a year. Fees, transfer limits and how quickly banks and customers adopt the system have not yet been made clear.",
+  "sources": [
+   {
+    "name": "Albanian Telegraphic Agency (ATA)",
+    "url": "http://en.ata.gov.al/2026/12/03/albania-launches-24-7-instant-payment-system-logging-22000-transactions-on-day-one/"
+   },
+   {
+    "name": "inAlbania",
+    "url": "https://www.inalbania.info/albania-launches-24-7-instant-payment-system-logging-22000-transactions-on-day-one/"
+   },
+   {
+    "name": "CE Report",
+    "url": "https://www.cereport.eu/news/business/94660"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-real-estate-construction-costs-q3-2026-12-03",
+  "date": "2026-12-03",
+  "country": "Albania",
+  "category": "Real estate",
+  "headline": "Albania's housing construction costs rise 1% in Q3 2026 as wages climb 4.6%",
+  "summary": "INSTAT's construction cost index for dwellings rose 1% year on year in the third quarter of 2026, slower than the 1.4% increase a year earlier, and 0.4% from the previous quarter. Labour costs rose 4.6% and other costs 6.4%, while material prices fell 0.6%.",
+  "why": "Developers and buyers of new apartments, including diaspora and coastal buyers, face modest cost pressure that comes mainly from wages rather than materials. Whether this feeds into sale prices depends on demand and on each developer's pricing.",
+  "sources": [
+   {
+    "name": "INSTAT",
+    "url": "https://www.instat.gov.al/en/themes/prices/construction-cost-index/publications/2026/construction-cost-index-for-dwellings-q3-2026/"
+   },
+   {
+    "name": "inAlbania",
+    "url": "https://www.inalbania.info/instat-wage-increases-drive-up-construction-costs-as-material-prices-decline/"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
   "id": "kosovo-eu-growth-plan-100m-payment-2026-12-07",
   "date": "2026-12-07",
   "country": "Kosovo",
