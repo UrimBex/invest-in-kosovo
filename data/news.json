@@ -1,5 +1,69 @@
 [
  {
+  "id": "north-macedonia-policy-2027-budget-adopted-2026-12-09",
+  "date": "2026-12-09",
+  "country": "North Macedonia",
+  "category": "Policy & regulation",
+  "headline": "North Macedonia adopts 2027 budget of about €7.2bn with a deficit of 3.5% of GDP",
+  "summary": "North Macedonia's parliament approved the 2027 budget with revenues of 395.4bn denars, up 5.7%, and spending of 440.4bn denars (roughly €7.2bn), up 4.8%, leaving a deficit of 45bn denars or 3.5% of projected GDP. The plan allocates 40.8bn denars to capital spending and assumes 3.8% growth and 3.2% inflation, with tax revenue projected to rise 6.4%.",
+  "why": "Contractors, suppliers to public projects and investors watching public finances are most affected, as the deficit target stays at the same level as in 2026 and capital spending is a key growth driver. How much of the capital budget is actually executed, and whether the growth and revenue assumptions hold, remains to be seen.",
+  "sources": [
+   {
+    "name": "Faktor.mk",
+    "url": "https://faktor.mk/sobranieto-go-usvoi-budzetot-za-2027-godina-kolku-pari-kje-se-potroshat-za-plati-a-kolku-za-kapitalni-investicii"
+   },
+   {
+    "name": "Nova Makedonija",
+    "url": "https://novamakedonija.com.mk/makedonija/sobranieto-go-usvoi-budjetot-za-2027-godina-prihodite-planirani-na-3954-milijardi-denari/"
+   },
+   {
+    "name": "Expres.mk",
+    "url": "https://expres.mk/biznis/usvoen-budhetot-za-2027-godina-tezhok-rechisi-7-2-milijardi-evra/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-macro-inflation-nov-3-5-2026-12-09",
+  "date": "2026-12-09",
+  "country": "Albania",
+  "category": "Macro",
+  "headline": "Albania's inflation rises to 3.5% in November, the highest in about three years",
+  "summary": "Albania's annual consumer price inflation reached 3.5% in November 2026, up from 3.4% in October and 2.1% a year earlier, according to INSTAT; prices fell 0.1% from the previous month. Food contributed about 1.4 percentage points of the annual rise, housing and utilities about 0.7 points and transport about 0.6 points, with transport prices up 9.6% year on year.",
+  "why": "Inflation is now above the Bank of Albania's 3% target, which matters for borrowers, savers and businesses facing higher costs, especially with the 2027 VAT increase ahead. Whether the central bank responds with tighter policy, given the strong lek, is still uncertain.",
+  "sources": [
+   {
+    "name": "INSTAT",
+    "url": "https://www.instat.gov.al/sq/temat/cmimet/indeksi-i-cmimeve-te-konsumit/publikimet/2026/indeksi-i-cmimeve-te-konsumit-nentor-2026/"
+   },
+   {
+    "name": "Lapsi.al",
+    "url": "https://lapsi.al/ne-nentor-inflacioni-kercen-ne-3-5-me-i-larti-ne-tre-vjet-i1099873"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "region-energy-kosovo-coal-exports-north-macedonia-2026-12-09",
+  "date": "2026-12-09",
+  "country": "Region",
+  "category": "Energy",
+  "headline": "Kosovo starts lignite shipments to North Macedonia under 3m-tonne, three-year deal",
+  "summary": "Coal transport from Kosovo to North Macedonia began on 9 December under an intergovernmental agreement for about three million tonnes of lignite over three years, according to North Macedonia's customs administration. About 200 trucks a day are expected to cross the Blace border terminal, which customs is reorganising to run at full capacity.",
+  "why": "The deal gives Kosovo's state utility KEK an export outlet and supports North Macedonia's coal-fired power generation, while hauliers and border traffic at Blace are directly affected. Pricing has not been detailed in the reports, and the deal has drawn criticism in Kosovo as the country imports costly electricity during its own supply shortfall.",
+  "sources": [
+   {
+    "name": "Kosovo Online",
+    "url": "https://www.kosovo-online.com/vesti/ekonomija/dauti-poceo-transport-uglja-sa-kosova-u-severnu-makedoniju-za-elektrane-9-12-2026"
+   },
+   {
+    "name": "bne IntelliNews",
+    "url": "https://www.intellinews.com/coal-transport-from-kosovo-to-north-macedonia-begins-under-3mn-tonne-deal/"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
   "id": "kosovo-banking-bank-profit-jan-oct-169m-2026-12-08",
   "date": "2026-12-08",
   "country": "Kosovo",
