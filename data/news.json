@@ -1,5 +1,77 @@
 [
  {
+  "id": "kosovo-macro-inflation-november-2026-12-10",
+  "date": "2026-12-10",
+  "country": "Kosovo",
+  "category": "Macro",
+  "headline": "Kosovo's annual inflation eases to 5.9% in November as transport prices fall 4.9% in a month",
+  "summary": "Harmonised consumer prices in Kosovo were 5.9% higher in November than a year earlier, down from 7.1% in October, and fell 0.8% from the previous month, according to the Kosovo Agency of Statistics. The monthly drop came mainly from transport (-4.9%), while housing, water, electricity and fuel prices rose 2.1% on the month.",
+  "why": "Transport (+16.2%) and housing and utilities (+11.3%) remain the biggest annual cost pressures for households and businesses, which matters for wage talks, rents and operating budgets. It is unclear whether the November easing will hold given the winter energy situation and electricity supply problems.",
+  "sources": [
+   {
+    "name": "Koha (citing Kosovo Agency of Statistics)",
+    "url": "https://www.koha.net/ekonomi/ask-cmimet-nga-tetori-ne-nentor-rane-per-08-percent-krahasuar-me-vjet-u-rriten-per-59percent"
+   },
+   {
+    "name": "SeeNews",
+    "url": "https://seenews.com/news/kosovos-harmonised-annual-inflation-slows-down-in-nov-1306543"
+   },
+   {
+    "name": "Trading Economics (October figure)",
+    "url": "https://tradingeconomics.com/kosovo/inflation-cpi"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-fdi-q3-decline-2026-12-10",
+  "date": "2026-12-10",
+  "country": "Albania",
+  "category": "Investment climate",
+  "headline": "Albania's FDI inflows fall 6.5% to €420m in Q3 2026; real estate takes 43%",
+  "summary": "Foreign direct investment into Albania reached about €420 million in the third quarter of 2026, 6.5% less than a year earlier, according to Bank of Albania data. Over January–September, inflows still totalled about €1.56 billion, up 29.7% year on year, with real estate (43%) and financial intermediation (18%) the largest recipients in Q3.",
+  "why": "The heavy weight of property purchases shows how much Albania's FDI depends on real estate demand, including from diaspora and foreign buyers, rather than manufacturing. Whether the quarterly dip reflects the strong lek and higher costs or is a one-off is not yet clear from the data.",
+  "sources": [
+   {
+    "name": "Bank of Albania – FDI time series",
+    "url": "https://www.bankofalbania.org/Statistikat/Statistikat_e_Sektorit_te_Jashtem/Investimet_e_huaja_direkte/Seri_Kohore-Investimet_e_Huaja.html"
+   },
+   {
+    "name": "Monitor.al",
+    "url": "https://monitor.al/investimet-e-huaja-pesuan-renie-ne-tremujorin-e-trete-te-vitit/"
+   },
+   {
+    "name": "CNA",
+    "url": "https://www.cna.al/ekonomi/investimet-e-huaja-pesuan-renie-ne-tremujorin-e-trete-te-vitit-i482832"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "north-macedonia-trade-deficit-jan-oct-2026-12-04",
+  "date": "2026-12-04",
+  "country": "North Macedonia",
+  "category": "Trade",
+  "headline": "North Macedonia's trade deficit reaches €2.97bn in January–October 2026 as exports rise 10%",
+  "summary": "North Macedonia exported goods worth about €7.38 billion and imported €10.34 billion in the first ten months of 2026, leaving a deficit of about €2.97 billion, with exports up around 10% and imports up about 8% in denar terms, per State Statistical Office data. Exports covered 71.3% of imports, and Germany remained the largest trading partner, while EU countries accounted for 58.7% of total trade.",
+  "why": "Export growth driven by foreign-owned factories supports manufacturers and suppliers, but food imports alone reached €938 million by October and are on course to exceed €1 billion for a third year. How strongly EU demand holds up in 2027 is the main uncertainty for exporters.",
+  "sources": [
+   {
+    "name": "TRN (citing State Statistical Office)",
+    "url": "https://trn.mk/trgovskiot-deficzit-iznesuva-297-milijardi-evra-i-pokraj-rastot-na-izvozot/"
+   },
+   {
+    "name": "Bloomberg Adria",
+    "url": "https://mk.bloombergadria.com/ekonomija/makedonija/118533/uvozot-na-hrana-kje-nadmine-milijarda-evra-na-sto-se-trosat-subvenciite/news"
+   },
+   {
+    "name": "FX.co (Trading Economics)",
+    "url": "https://www.fx.co/en/forex-news/3327303"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
   "id": "north-macedonia-policy-2027-budget-adopted-2026-12-09",
   "date": "2026-12-09",
   "country": "North Macedonia",
