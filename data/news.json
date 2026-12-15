@@ -1,5 +1,109 @@
 [
  {
+  "id": "kosovo-energy-kosova-b2-restart-2026-12-14",
+  "date": "2026-12-14",
+  "country": "Kosovo",
+  "category": "Energy",
+  "headline": "Kosovo's 250 MW Kosova B2 coal unit returns to the grid after a three-day boiler outage",
+  "summary": "Power producer KEK reconnected unit B2 on 14 December at 250 MW after repairing more than 65 boiler tubes, about 40 more than first estimated, and heat supply to Prishtina's district heating resumed. Grid operator KOSTT had already lifted the rolling power cuts on the evening of 11 December, crediting stronger wind generation.",
+  "why": "The restart eases pressure on businesses and households that faced scheduled outages and on the cost of emergency electricity imports. Supply remains tight because sister unit B1 is still offline for refurbishment, with completion expected in late January, and KOSTT says imports cover about 45% of consumption.",
+  "sources": [
+   {
+    "name": "Kallxo",
+    "url": "https://kallxo.com/lajm/rikthimi-ne-operim-i-njesise-b2-kek-u-jep-detaje/"
+   },
+   {
+    "name": "IntelliNews via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/kosovos-kek-restarts-kosova-b2-173627454.html"
+   },
+   {
+    "name": "Koha",
+    "url": "https://www.koha.net/arberi/hiqen-reduktimet-nje-ore-e-gjysme-pas-ndaljes-se-bllokut-b2"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-budget-public-investment-2025-2026-12-14",
+  "date": "2026-12-14",
+  "country": "Albania",
+  "category": "Macro",
+  "headline": "Albania's public investment rose 13.4% to 131.6bn lek in 2025, but reached 83.8% of plan",
+  "summary": "Finance Minister Petrit Malaj told parliament that public investment came to 131.6 billion lek (about €1.47 billion) in 2025, up 13.4% on 2024, while presenting the final accounts for that year's budget. Total public spending was 801.7 billion lek, or 30.2% of GDP, and 20.3 billion lek of the investment was financed from abroad.",
+  "why": "The figures matter to contractors and investors who depend on public roads, utilities and other infrastructure. They describe 2025 rather than current spending, and the gap between planned and actual capital spending shows that budgeted projects are not always delivered on schedule.",
+  "sources": [
+   {
+    "name": "KosovaPress",
+    "url": "https://kosovapress.com/article/shqiperia-rrit-investimet-publike-me-13-4"
+   },
+   {
+    "name": "Albanian Telegraphic Agency (ATA)",
+    "url": "https://en.ata.gov.al/2026/12/14/albanias-public-investment-rises-13-4-to-131-6-billion-leks-in-2025/"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
+  "id": "north-macedonia-construction-building-permits-october-2026-12-10",
+  "date": "2026-12-10",
+  "country": "North Macedonia",
+  "category": "Real estate",
+  "headline": "North Macedonia issues 575 building permits in October 2026, up 28.9% in a year",
+  "summary": "North Macedonia issued 575 building permits in October 2026, 28.9% more than a year earlier, while their expected total value was roughly flat at 10.6 billion denars (about €172 million). The permits cover 1,920 planned homes, and the Skopje region accounted for 287 permits, or half of the total.",
+  "why": "The data is relevant to developers, construction suppliers and buyers watching future housing supply, especially around Skopje. Permits show intentions rather than completed homes, and monthly figures can swing sharply.",
+  "sources": [
+   {
+    "name": "State Statistical Office of North Macedonia",
+    "url": "https://www.stat.mk/mk/stat/%D0%B8%D0%BD%D0%B4%D1%83%D1%81%D1%82%D1%80%D0%B8%D1%98%D0%B0-%D0%B5%D0%BD%D0%B5%D1%80%D0%B3%D0%B8%D1%98%D0%B0-%D0%B8-%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D0%B0-%D1%81%D1%80%D0%B5%D0%B4%D0%B8%D0%BD%D0%B0/gradezhnishtvo/%D0%B8%D0%B7%D0%B4%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8-%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B5%D0%BD%D0%B8%D1%98%D0%B0-%D0%B7%D0%B0-%D0%B3%D1%80%D0%B0%D0%B4%D0%B5%D1%9A%D0%B5/%D0%B8%D0%B7%D0%B4%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8-%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B5%D0%BD%D0%B8%D1%98%D0%B0-%D0%B7%D0%B0-%D0%B3%D1%80%D0%B0%D0%B4%D0%B5%D1%9A%D0%B5-%D0%BE%D0%BA%D1%82%D0%BE%D0%BC%D0%B2%D1%80%D0%B8-2026-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0/"
+   },
+   {
+    "name": "Faktor.mk",
+    "url": "https://faktor.mk/gradeznata-ekspanzija-se-koncentrira-vo-skopje-polovina-od-site-dozvoli-za-gradenje-se-vo-glavniot-region"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-tourism-foreign-visitor-spending-9m-2026-12-10",
+  "date": "2026-12-10",
+  "country": "Albania",
+  "category": "Macro",
+  "headline": "Foreign visitors spend a record €5bn in Albania in January–September 2026, up 13.7%",
+  "summary": "Foreign visitors spent about €5 billion in Albania in the first nine months of 2026, 13.7% more than a year earlier, according to Bank of Albania balance of payments data. Arrivals of foreign nationals grew more slowly, by 4.9% to 10.7 million, and the travel surplus after Albanians' own spending abroad rose 15% to €2.4 billion.",
+  "why": "Hotels, coastal property owners and tourism investors are the most directly exposed to this income. Just over half of it, €2.6 billion, came in July–September, so earnings remain highly seasonal, and the national totals do not show how the money is spread between regions.",
+  "sources": [
+   {
+    "name": "Monitor.al",
+    "url": "https://monitor.al/turizmi-te-huajt-jo-xhepshpuar-shpenzuan-nje-rekord-prej-5-miliarde-eurosh-per-9-mujorin-2026/"
+   },
+   {
+    "name": "RTSH via inAlbania",
+    "url": "https://www.inalbania.info/foreign-visitors-spend-e5-billion-in-albania-in-first-nine-months-of-2026/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "kosovo-real-estate-housing-prices-q3-2026-12-02",
+  "date": "2026-12-02",
+  "country": "Kosovo",
+  "category": "Real estate",
+  "headline": "Kosovo's home prices rise 10.7% in a year in Q3 2026; Prishtina region up 12.2%",
+  "summary": "Residential property prices in Kosovo were 10.7% higher in the third quarter of 2026 than a year earlier, according to the Kosovo Agency of Statistics. The Prishtina region led with a 12.2% rise against 8.2% elsewhere, while the increase from the previous quarter was 1.1%.",
+  "why": "Higher prices affect diaspora and first-time buyers directly, as well as developers and owners considering a sale. The index shows broad regional averages, so prices for a particular neighbourhood or building can differ considerably.",
+  "sources": [
+   {
+    "name": "Zëri",
+    "url": "https://zeri.info/ekonomia/cmimet-e-banesave-rriten-per-mbi-10-ne-prishtine-shenohet-rritje-edhe-me-e-madhe/"
+   },
+   {
+    "name": "Telegrafi",
+    "url": "https://telegrafi.com/ask-cmimet-e-pronave-te-banimit-ne-kosove-rriten-per-107-per-qind/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
   "id": "kosovo-energy-daily-power-cuts-cold-snap-2026-12-11",
   "date": "2026-12-11",
   "country": "Kosovo",
