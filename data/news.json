@@ -1,5 +1,125 @@
 [
  {
+  "id": "north-macedonia-energy-crisis-state-negotino-2026-12-15",
+  "date": "2026-12-15",
+  "country": "North Macedonia",
+  "category": "Energy",
+  "headline": "North Macedonia declares 30-day electricity crisis; household power prices to rise from January",
+  "summary": "The government declared a 30-day crisis state in the power sector and released about 2,700 tonnes of fuel oil from state reserves to the public generator ESM, while preparing to restart the oil-fired Negotino plant. The energy regulator's head said prices will rise 3–3.5% for the first two consumption blocks from New Year, and somewhat more for the higher blocks.",
+  "why": "Households, and property owners with higher consumption in particular, face larger bills, while companies gain some assurance on winter supply. The exact tariffs had not been published, and it is unclear whether the measures will be extended beyond 30 days.",
+  "sources": [
+   {
+    "name": "Bloomberg Adria",
+    "url": "https://mk.bloombergadria.com/ekonomija/makedonija/119041/vladata-proglasi-krizna-sostojba-vo-energetikata-strujata-poskapuva/news"
+   },
+   {
+    "name": "Nezavisen Vesnik",
+    "url": "https://nezavisen.mk/vladata-proglasi-energetska-kriza-strujata-poskapuva/"
+   },
+   {
+    "name": "IntelliNews",
+    "url": "https://www.intellinews.com/north-macedonia-declares-30-day-state-of-emergency-in-energy-sector-prepares-negotino-power-plant-restart/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "kosovo-energy-regulator-draft-report-import-capacity-2026-12-15",
+  "date": "2026-12-15",
+  "country": "Kosovo",
+  "category": "Energy",
+  "headline": "Kosovo regulator's draft report: power import capacity bought at €1.11/MWh later cost up to €798",
+  "summary": "A confidential draft report by Kosovo's Energy Regulatory Office, seen by Prishtina Insight, says cross-border capacity secured for 2024 at €1.11 per MWh went back to daily auctions, where the price reached €798.32 on one day. Supplier KESCO reported paying €9.06 million for such capacity in 2024, against about €0.9 million in 2023.",
+  "why": "Import costs feed into electricity bills, so the findings matter to households, businesses and energy investors who follow how the market is supervised. The report is a draft, its findings have been passed to the Special Prosecution, and no wrongdoing has been established.",
+  "sources": [
+   {
+    "name": "Prishtina Insight",
+    "url": "https://prishtinainsight.com/secret-report-electricity-trading-practices-may-have-cost-kosovo-consumers-millions-mag/"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
+  "id": "albania-real-estate-zvernec-resort-4bn-2026-12-15",
+  "date": "2026-12-15",
+  "country": "Albania",
+  "category": "Real estate",
+  "headline": "Albania's PM puts planned Zvërnec coastal resort at over €4bn, with €700m in yearly revenue",
+  "summary": "Prime Minister Edi Rama said the planned resort at Zvërnec, on the coast near Vlora, is worth more than €4 billion and could bring in about €700 million a year. A week earlier, Balkan Insight reported that Albanian authorities had acknowledged damage to the Zvërnec protected area linked to the project.",
+  "why": "A project of this size would affect land, construction and tourism businesses along the southern coast, including people considering property near Vlora. The figures are the prime minister's own estimates, and the project faces protests and environmental objections.",
+  "sources": [
+   {
+    "name": "Albanian Telegraphic Agency (ATA)",
+    "url": "https://en.ata.gov.al/2026/12/15/rama-on-zvernec-project-over-e4b-investment-e700m-in-annual-revenue/"
+   },
+   {
+    "name": "Balkan Insight",
+    "url": "https://balkaninsight.com/2026/12/08/albania-admits-planned-resort-has-damaged-zvernec-protected-area/bi/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-banking-ebrd-raiffeisen-50m-2026-12-14",
+  "date": "2026-12-14",
+  "country": "Albania",
+  "category": "Banking & finance",
+  "headline": "EBRD lends up to €50m to Raiffeisen Bank Albania to expand small-business and green lending",
+  "summary": "The loan strengthens the bank's loss-absorbing buffer under Bank of Albania rules and supports lending to micro, small and medium-sized firms, including in less developed regions. The OPEC Fund may add up to €40 million in parallel, and the bank aims to direct up to 30% of the proceeds to green investments.",
+  "why": "Smaller Albanian companies, especially outside the main centres, are the intended borrowers. The OPEC Fund portion is not confirmed, and the EBRD's summary does not set out the terms businesses will be offered.",
+  "sources": [
+   {
+    "name": "EBRD",
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-lends--50-million-to-raiffeisen-bank-albania.html"
+   },
+   {
+    "name": "SeeNews",
+    "url": "https://seenews.com/news/ebrd-lending-raiffeisen-bank-albania-50-mln-euro-1306781"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "kosovo-energy-kek-replacement-power-b1-2026-12-12",
+  "date": "2026-12-12",
+  "country": "Kosovo",
+  "category": "Policy & regulation",
+  "headline": "Kosovo orders KEK to buy power replacing lost B1 output until 31 January, with state compensation",
+  "summary": "The government placed a temporary public service obligation on state utility KEK to cover the missing output of unit B1, about 300 MW, and will reimburse its verified net costs. Koha reports that Kosovo imported about €50 million of electricity in the first ten days of December, as peak prices passed €500 per MWh, up from about €270.",
+  "why": "The order shifts the immediate cost of replacement power from the household supplier to KEK and the state budget, which matters to consumers and taxpayers. The final bill depends on market prices and on when B1 returns, and the decision leaves open how consumer bills will be affected.",
+  "sources": [
+   {
+    "name": "Government of Kosovo – decision 01/20",
+    "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendim-i-mbledhjes-se-20-te-te-Qeverise-se-Republikes-se-Kosoves.pdf"
+   },
+   {
+    "name": "Koha",
+    "url": "https://www.koha.net/en/arberi/qeveria-obligon-kek-un-te-bleje-rrymen-per-sasine-qe-se-prodhon-blloku-b1"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-real-estate-tirana-permits-record-2026-12-11",
+  "date": "2026-12-11",
+  "country": "Albania",
+  "category": "Real estate",
+  "headline": "Tirana, Albania: building permits estimated at a record 2.6m m² in January–October 2026",
+  "summary": "Monitor magazine estimates the permitted area is about 36% above the previous record of roughly 1.9 million m² set in 2024, based on what developers paid in infrastructure tax. The city collected 19.4 billion lek from that tax in ten months, nearly three times the total for all of 2025.",
+  "why": "The figures matter to apartment buyers, owners and developers in Tirana because they point to the amount of new housing and commercial space in the pipeline. The area is an indirect estimate rather than an official statistic, and construction often starts two to three years after a permit.",
+  "sources": [
+   {
+    "name": "Monitor",
+    "url": "https://monitor.al/tirane-siperfaqja-e-lejeve-te-ndertimit-vleresohet-ne-rekordin-e-2-6-mln-m%C2%B2-per-10-mujorin-2026/"
+   },
+   {
+    "name": "Lapsi.al",
+    "url": "https://lapsi.al/tirane-siperfaqja-e-lejeve-te-ndertimit-vleresohet-ne-rekordin-e-2-6-mln-m-per-10-mujorin-2026-i1100004"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
   "id": "kosovo-energy-kosova-b2-restart-2026-12-14",
   "date": "2026-12-14",
   "country": "Kosovo",
