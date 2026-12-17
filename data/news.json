@@ -1,5 +1,105 @@
 [
  {
+  "id": "albania-central-bank-policy-rate-hold-2026-12-16",
+  "date": "2026-12-16",
+  "country": "Albania",
+  "category": "Central bank",
+  "headline": "Albania's central bank holds its key rate at 2.5% with inflation at 3.5%, above the 3% target",
+  "summary": "The Bank of Albania ended the year with its policy rate unchanged at 2.5%, although inflation edged up to 3.5% in November from 3.4% in October. Lending to the private sector was up 15.8% in October and private-sector wages rose 11.3% in the third quarter, while the bank said a stronger lek offset part of the rise in food and fuel prices.",
+  "why": "The decision matters to businesses and home buyers borrowing in lek, and to exporters and foreign-currency earners exposed to the strong lek. The bank expects inflation to stay near its target in the medium term, but sees risks tilted towards higher inflation and weaker growth because of energy and geopolitical tensions.",
+  "sources": [
+   {
+    "name": "Top Channel",
+    "url": "https://top-channel.tv/2026/12/16/norma-e-interesit-nuk-ndryshon-guvernatori-i-bsh-gent-sejko-norma-mbetet-ne-2-5-inflacioni-brenda-objektivit-gjate-vitit-2027/"
+   },
+   {
+    "name": "Ekofin",
+    "url": "https://ekofin.al/bsh-mban-normen-baze-2-5-paketa-fiskale-2027-pritet-te-ule-inflacionin/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "north-macedonia-policy-wage-guarantee-bankruptcy-2026-12-16",
+  "date": "2026-12-16",
+  "country": "North Macedonia",
+  "category": "Policy & regulation",
+  "headline": "North Macedonia proposes covering up to three months of unpaid wages when employers go bankrupt",
+  "summary": "The economy and labour ministry presented draft legal changes that would let workers of bankrupt companies claim up to three months of unpaid wages and contributions without waiting for proceedings to end. At the same meeting with unions and employers, the minimum wage came up: the government plans a 7–10% rise in March 2027, while the main union federation is asking for €600.",
+  "why": "Both measures concern employers and investors with staff in the country, through labour costs and the handling of insolvencies. The guarantee scheme is still a draft, its funding was not explained in the reports, and the minimum wage is due to be discussed in January and February.",
+  "sources": [
+   {
+    "name": "Sloboden Pecat",
+    "url": "https://www.slobodenpecat.mk/rabotnicite-kje-dobivaat-do-tri-plati-ako-firmata-im-odi-vo-stechaj/"
+   },
+   {
+    "name": "Vecer",
+    "url": "https://www.vecer.press/rabotniczite-ke-dobivaat-nadomestok-za-tri-plati-pri-stechaj-za-minimalnata-plata-ke-se-razgovara-dogodina/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "kosovo-energy-kesco-imports-21m-december-2026-12-15",
+  "date": "2026-12-15",
+  "country": "Kosovo",
+  "category": "Energy",
+  "headline": "Kosovo's KESCO spends over €21m on power imports in 15 days, against €8m planned for the month",
+  "summary": "Electricity supplier KESCO said imports for universal-service customers cost more than €21 million between 1 and 15 December, over twice the roughly €8 million that current tariffs allow for the whole month. Daily consumption averaged about 28,272 MWh and the peak load reached 1,430 MW.",
+  "why": "The gap between import costs and tariffs affects the supplier's finances and matters to households and businesses that depend on regulated supply. It is not yet known how the extra cost will be covered, or whether it will be reflected in future tariffs.",
+  "sources": [
+   {
+    "name": "Kallxo",
+    "url": "https://kallxo.com/lajm/per-dy-jave-kesco-importoi-rryme-ne-vlere-mbi-21-milione-euro/"
+   },
+   {
+    "name": "Koha",
+    "url": "https://www.koha.net/arberi/kesco-bleme-rryme-21-milione-euro-per-15-dite-parashihej-8-milione-per-tere-muajin"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "kosovo-budget-capital-funds-to-pensions-2026-12-15",
+  "date": "2026-12-15",
+  "country": "Kosovo",
+  "category": "Policy & regulation",
+  "headline": "Kosovo moves about €46m to pensions and social schemes, €36m of it from capital investment",
+  "summary": "The government approved a year-end reallocation of about €46 million to subsidies and transfers, with roughly €36 million taken from capital investment and €10 million from other categories. More than €29 million goes to basic and social pensions; by the end of September only €225.5 million, or about 30%, of the €750.9 million planned for 2026 capital projects had been spent.",
+  "why": "Construction firms and suppliers working on public projects are the most exposed to lower capital spending, while pensioners and social-scheme recipients benefit. Koha reported that the government had not answered its questions about which projects the money was taken from.",
+  "sources": [
+   {
+    "name": "Koha",
+    "url": "https://www.koha.net/ekonomi/miliona-te-investimeve-kapitale-qeveria-i-riorienton-ne-pensione-e-skema-sociale"
+   },
+   {
+    "name": "Albinfo",
+    "url": "https://www.albinfo.ch/qeveria-ndan-mbi-46-milione-euro-per-pensione-dhe-skema-sociale-ja-si-shperndahen-mjetet/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-investment-vlora-airport-assessment-2026-12-15",
+  "date": "2026-12-15",
+  "country": "Albania",
+  "category": "Investment climate",
+  "headline": "Albania advances independent assessment of unfinished Vlora airport after ending its concession",
+  "summary": "Parliament's legal affairs committee backed a government act allowing an independent expert to assess the unfinished Vlora airport, whose 2021 concession the state terminated in August. The expert is to verify completed works and the funds needed to make the airport operational, while the dispute with the concessionaire is in international arbitration.",
+  "why": "The airport is relevant to tourism operators, property owners and buyers on the southern coast, and the case matters to investors in public–private projects. The opening date, completion cost, operating model and outcome of the arbitration are all open, and the opposition has criticised the act for bypassing competitive procedures.",
+  "sources": [
+   {
+    "name": "Euronews Albania",
+    "url": "https://euronews.al/komisioni-i-ligjeve-miraton-aktin-normativ-per-aeroportin-e-vlores-bylykbashi-kishin-becchettin-na-shtohet-bexheti/"
+   },
+   {
+    "name": "Koha Jonë",
+    "url": "https://kohajone.com/aktualitet/aeroporti-i-vlores-zv-ministrja-mucaj-shteti-nuk-ka-garantuar-shlyerjen-e-kredise-se-koncesionarit/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
   "id": "north-macedonia-energy-crisis-state-negotino-2026-12-15",
   "date": "2026-12-15",
   "country": "North Macedonia",
