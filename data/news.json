@@ -1,5 +1,109 @@
 [
  {
+  "id": "kosovo-macro-gdp-q3-2026-2026-12-18",
+  "date": "2026-12-18",
+  "country": "Kosovo",
+  "category": "Macro",
+  "headline": "Kosovo's GDP grows 4.12% in Q3 2026, slightly faster than 4.02% in Q2",
+  "summary": "Kosovo's economy expanded 4.12% in real terms in the third quarter from a year earlier, according to statistics agency ASK, after 4.02% in the second quarter and 3.99% in the third quarter of 2025. Household consumption rose 5.26% and exports 4.5%, while investment (gross capital formation) grew a slower 2.79%; finance and insurance led the sectors at 8.44%, with construction up 3.59% and real estate 0.59%.",
+  "why": "The figures matter to businesses and lenders that depend on household demand, and show property-related activity growing more slowly than the economy as a whole. The data stop in September, so they do not capture December's power cuts and high electricity import costs.",
+  "sources": [
+   {
+    "name": "KosovaPress (ASK data)",
+    "url": "https://kosovapress.com/article/bruto-prodhimi-vendor-shenon-rritje-4-12-per-qind-ne-tremujorin-e-trete-2026"
+   },
+   {
+    "name": "KosovaPress",
+    "url": "https://kosovapress.com/article/murati-ekonomia-e-kosoves-po-rritet-pavaresisht-sfidave-globale-me-energji-e-nafte"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "north-macedonia-investment-data-centre-2bn-2026-12-18",
+  "date": "2026-12-18",
+  "country": "North Macedonia",
+  "category": "Companies & deals",
+  "headline": "North Macedonia in final talks on a data centre worth nearly €2bn, prime minister says",
+  "summary": "Prime Minister Hristijan Mickoski said on 18 December that talks with a foreign investor on a data centre worth almost €2 billion are in their last phase, with a foundation stone possible in spring if they succeed. The site would also hold a technology park with two multinational companies, and he expects the project to take shape during 2027.",
+  "why": "A project of this size would matter to construction firms, energy suppliers and technology workers in the country. No contract has been announced, the investor has not been named, and the location and power supply have not been detailed.",
+  "sources": [
+   {
+    "name": "MIA",
+    "url": "https://mia.mk/story/%D0%B2%D0%BB%D0%B0%D0%B4%D0%B0%D1%82%D0%B0-%D0%B5-%D0%B2%D0%BE-%D0%B7%D0%B0%D0%B2%D1%80%D1%88%D0%BD%D0%B8-%D1%80%D0%B0%D0%B7%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8-%D1%81%D0%BE-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D0%B8-%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%82%D0%BE%D1%80-%D0%B7%D0%B0-%D0%B8%D0%B7%D0%B3%D1%80%D0%B0%D0%B4%D0%B1%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B0%D1%82%D0%B0%D1%86%D0%B5%D0%BD%D1%82%D0%B0%D1%80-%D0%B2%D1%80%D0%B5%D0%B4%D0%B5%D0%BD-%D0%B4%D0%B2%D0%B5-%D0%BC%D0%B8%D0%BB%D0%B8%D1%98%D0%B0%D1%80%D0%B4%D0%B8-%D0%B5%D0%B2%D1%80%D0%B0seh"
+   },
+   {
+    "name": "360 Stepeni",
+    "url": "https://360stepeni.mk/mitskoski-vo-zavrshna-faza-sme-na-pregovori-za-investitsija-od-dve-milijardi-evra-vo-data-tsentar-i-tehnoloshki-park/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-companies-ebrd-balfin-25m-loan-2026-12-18",
+  "date": "2026-12-18",
+  "country": "Albania",
+  "category": "Companies & deals",
+  "headline": "EBRD lends up to €25m to Albania's BALFIN Group for retail expansion in the region and Moldova",
+  "summary": "The European Bank for Reconstruction and Development is lending up to €25 million to BALFIN Group to open and modernise stores in the Western Balkans and to enter Moldova with the Jumbo brand. Almost half of the investment is meant for greener retail operations, and the deal was signed during the EBRD president's visit to Albania.",
+  "why": "The loan is relevant to retail landlords, suppliers and competitors in the markets where BALFIN's Neptun, Jumbo and Flying Tiger stores operate. The reports give no split by country or number of new stores, so the effect on any one market is not yet clear.",
+  "sources": [
+   {
+    "name": "EBRD",
+    "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-supports-regional-expansion-of-balfin-group.html"
+   },
+   {
+    "name": "Ekofin",
+    "url": "https://ekofin.al/berzh-25-mln-euro-kredi-per-grupin-balfin-per-investimet-e-reja/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "kosovo-energy-coal-strategy-2027-2037-2026-12-16",
+  "date": "2026-12-16",
+  "country": "Kosovo",
+  "category": "Energy",
+  "headline": "Kosovo to revise its energy strategy to allow new coal power; draft expected in about six weeks",
+  "summary": "Prime Minister Albin Kurti told the Assembly on 16 December that the energy strategy will be revised to plan new coal-fired capacity, citing control of the Ujman reservoir and institutional stability as preconditions. Economy Minister Artane Rizvanolli said the document needs six weeks and put energy investments completed, under way, in procurement or with financing secured at €1.1 billion.",
+  "why": "The change matters to energy investors, large electricity users and lenders, since it alters the planned mix between coal, renewables and imports. Cost, financing and a construction timetable have not been set out, and the strategy still has to go to the Assembly.",
+  "sources": [
+   {
+    "name": "Ekonomia Online",
+    "url": "https://ekonomiaonline.com/rizvanolli-i-pergjigjet-osmanit-gjashte-jave-per-strategjine-e-energjise"
+   },
+   {
+    "name": "bne IntelliNews",
+    "url": "https://www.intellinews.com/pm-kurti-sets-conditions-for-new-coal-fired-power-capacity-in-kosovo/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-realestate-services-sales-q3-2026-2026-12-16",
+  "date": "2026-12-16",
+  "country": "Albania",
+  "category": "Real estate",
+  "headline": "Albania's real estate firms lift sales 24.5% in Q3 2026, leading services; hotels up 18.2%",
+  "summary": "INSTAT data show net sales volume at real estate businesses rose 24.5% in the third quarter from a year earlier, slower than the 31.5% recorded in the first quarter but still ahead of the other service activities. Hotel sales grew 18.2% in July–September with their wage bill up 26.8%, while travel agencies' sales fell 7.8%.",
+  "why": "The numbers are relevant to property buyers, developers and hotel owners, including on the coast, and show pay costs in hotels rising faster than sales. They measure business turnover rather than home prices, so they do not show how much of the rise comes from prices or from the number of deals.",
+  "sources": [
+   {
+    "name": "Ekofin (INSTAT data)",
+    "url": "https://ekofin.al/pasurite-e-paluajtshme-dhe-hotelet-kryesojne-rritjen-e-sektorit-te-sherbimeve/"
+   },
+   {
+    "name": "Monitor",
+    "url": "https://monitor.al/pronat-mbeten-biznesi-me-i-mire-ndonese-ne-ngadalesim-kryesojne-rritjen-e-shitjeve-ne-t3-me-24-5/"
+   },
+   {
+    "name": "RTSH (Q1 data)",
+    "url": "https://rtsh.al/treguesit-e-sherbimeve-rritje-e-forte-e-pagave-dhe-e-shitjeve-te-pronave-te-paluajtshme-dhe-hoteleve/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
   "id": "kosovo-policy-budget-2027-final-vote-2026-12-17",
   "date": "2026-12-17",
   "country": "Kosovo",
