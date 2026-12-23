@@ -1,5 +1,85 @@
 [
  {
+  "id": "kosovo-energy-akuo-wind-farm-deal-2026-12-22",
+  "date": "2026-12-22",
+  "country": "Kosovo",
+  "category": "Energy",
+  "headline": "Kosovo signs €153m deal with France's Akuo for a 98 MW wind farm, buying power at €75.94/MWh",
+  "summary": "Kosovo's government signed agreements with French developer Akuo Energy for a 98 MW wind farm at Qyqavicë (Çiçavica) in Vushtrri, an investment of about €153 million. Akuo won Kosovo's first wind auction in November with a price of €75.94 per MWh, about 5% below the regulator's ceiling, and the state will buy the output for 15 years and provide the land.",
+  "why": "The deal matters to energy investors watching Kosovo's auction model, which is advised by the IFC and is meant to be followed by a second wind tender of up to 200 MW. No construction or start-up dates have been published, and the project will not ease this winter's reliance on imports and coal.",
+  "sources": [
+   {
+    "name": "bne IntelliNews",
+    "url": "https://www.intellinews.com/kosovo-signs-deal-with-french-akuo-energy-for-e153mn-cicavica-wind-farm/"
+   },
+   {
+    "name": "SeeNews",
+    "url": "https://seenews.com/news/akuo-energy-signs-ppa-with-kosovo-for-153-mln-euro-wind-farm-1307264"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "kosovo-trade-november-deficit-2026-12-22",
+  "date": "2026-12-22",
+  "country": "Kosovo",
+  "category": "Trade",
+  "headline": "Kosovo's November trade deficit widens 19.8% to €563m as imports rise 20.4%",
+  "summary": "Kosovo exported goods worth €108.4 million in November 2026, up 23.5% on a year earlier, while imports grew 20.4% to €671.3 million, according to the Kosovo Agency of Statistics. The monthly deficit reached €562.9 million against €469.9 million a year before, with exports covering only 16.1% of imports.",
+  "why": "Exporters and importers see a mixed picture: base metals led exports and Albania took about a quarter of sales to CEFTA, while fuel and other mineral products topped imports. How much of the import rise reflects this winter's energy shortfall is not broken out in the monthly data.",
+  "sources": [
+   {
+    "name": "Koha (citing Kosovo Agency of Statistics)",
+    "url": "https://www.koha.net/ekonomi/ne-nentor-kosova-eksportoi-mbi-108-milione-euro-mallra-importi-mbi-671-milione"
+   },
+   {
+    "name": "SeeNews",
+    "url": "https://seenews.com/news/kosovos-trade-deficit-widens-20-percent-yy-in-nov-1307243"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
+  "id": "albania-budget-capital-spending-november-2026-12-23",
+  "date": "2026-12-23",
+  "country": "Albania",
+  "category": "Policy & regulation",
+  "headline": "Albania spends only 25% of planned capital budget in November; 44.6% executed in 11 months",
+  "summary": "Finance Ministry data reported by CNA show Albania spent 8.2 billion lek on public investment in November 2026 against a plan of 32.6 billion lek, 19.2% less than a year earlier. Over January–November, 78.6 billion lek of the 176.2 billion lek annual programme was spent, leaving about 97.6 billion lek for December alone.",
+  "why": "Construction firms and suppliers to public projects face payment timing risk, as large shares of capital spending tend to be bunched at year-end. The IMF mission chief urged better project selection and multi-year ceilings, and it is unclear how much of the remaining budget will actually be spent in December.",
+  "sources": [
+   {
+    "name": "CNA (citing Ministry of Finance data)",
+    "url": "https://www.cna.al/ekonomi/bllokohen-investimet-ne-nentor-realizohet-vetem-25-e-fondit-fmn-kerkon-p-i484217"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "north-macedonia-macro-wages-october-2026-12-22",
+  "date": "2026-12-22",
+  "country": "North Macedonia",
+  "category": "Macro",
+  "headline": "North Macedonia's average net wage reaches 49,691 denars in October, up 4.7% in real terms",
+  "summary": "The State Statistical Office reported an average net wage of 49,691 denars for October 2026, 8.2% higher than a year earlier and 4.7% higher after inflation. Pay was highest in information and communications at 89,838 denars and lowest in hospitality at 35,857 denars.",
+  "why": "Employers and investors face rising labour costs, while firms selling to households benefit from stronger real incomes. More than half of sectors still pay below the national average, and it is uncertain whether real gains hold as electricity prices rise from January.",
+  "sources": [
+   {
+    "name": "Sloboden Pecat (citing State Statistical Office)",
+    "url": "https://www.slobodenpecat.mk/prosechnata-neto-plata-vo-oktomvri-dostigna-49-691-denar-godishen-rast-od-82-otsto/"
+   },
+   {
+    "name": "Bloomberg Adria",
+    "url": "https://mk.bloombergadria.com/ekonomija/makedonija/119516/prosecnata-plata-raste-no-nedostizna-e-za-polovina-od-sektorite/news"
+   },
+   {
+    "name": "SeeNews",
+    "url": "https://seenews.com/news/north-macedonias-real-net-wage-grows-4-7-percent-yy-in-oct-1307265"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
   "id": "kosovo-policy-car-import-duty-excise-2026-12-21",
   "date": "2026-12-21",
   "country": "Kosovo",
