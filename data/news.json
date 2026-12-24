@@ -1,5 +1,29 @@
 [
  {
+  "id": "albania-investment-climate-nvidia-data-centre-2026-12-23",
+  "date": "2026-12-23",
+  "country": "Albania",
+  "category": "Investment climate",
+  "headline": "Albania's PM says Nvidia is interested in a data centre project; plans are at an early stage",
+  "summary": "Prime Minister Edi Rama said on 15 December that Nvidia is interested in joining a large data centre project in Albania, after a two-day visit by an Nvidia team alongside Dell, Ramboll and Vertiv. Local media linked it to US firm Omnya AI's planned 1 GW 'Apollyon 1', reported at about $37 billion, starting with 200 MW at the Durana tech park near Durrës and later phases around Elbasan.",
+  "why": "If it went ahead it would be Albania's largest single foreign investment, relevant to energy, construction and land around Durrës and Elbasan. Nvidia has made no public investment commitment, Rama said the deal may not happen, and permits for the first site were still being sought.",
+  "sources": [
+   {
+    "name": "ATA (Albanian Telegraphic Agency)",
+    "url": "https://en.ata.gov.al/2026/12/16/pm-rama-nvidia-interested-in-building-major-data-centre-in-albania/"
+   },
+   {
+    "name": "DatacenterDynamics",
+    "url": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/"
+   },
+   {
+    "name": "bne IntelliNews",
+    "url": "https://www.intellinews.com/nvidia-explores-possibility-of-building-data-centre-in-albania-pm-says/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
   "id": "kosovo-eu-growth-plan-30m-at-risk-2026-12-23",
   "date": "2026-12-23",
   "country": "Kosovo",
