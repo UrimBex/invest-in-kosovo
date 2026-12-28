@@ -1,5 +1,65 @@
 [
  {
+  "id": "albania-real-estate-fdi-property-nine-months-2026-12-24",
+  "date": "2026-12-24",
+  "country": "Albania",
+  "category": "Real estate",
+  "headline": "Albania draws €801m of foreign property investment in Jan–Sep 2026, about double a year earlier",
+  "summary": "Bank of Albania data show non-residents put about €801 million into Albanian apartments and land in the first nine months of 2026, roughly twice the €403 million of the same period in 2025 and about 51% of total FDI, which reached a record €1.56 billion. Inflows peaked in the second quarter at about €438 million, linked in reports to Qatari land purchases at Zvërnec, and slowed to €191 million in the third quarter, still 27% higher than a year earlier.",
+  "why": "The surge matters for developers, coastal landowners and diaspora buyers, as foreign demand supports prices on the coast and in Tirana. Much of the jump rests on a few large land deals, and inflows into manufacturing and exports remain far smaller than into property.",
+  "sources": [
+   {
+    "name": "ATA",
+    "url": "https://ata.gov.al/2026/12/24/investimet-e-huaja-ne-pasuri-te-paluajtshme-arriten-ne-801-milione-euro-rritje-vjetore-45/"
+   },
+   {
+    "name": "CNA",
+    "url": "https://www.cna.al/ekonomi/bsh-raporton-mbi-800-milione-euro-investime-te-huaja-ne-pasuri-te-paluaj-i484387"
+   },
+   {
+    "name": "Gazeta Shqiptare",
+    "url": "https://gazetashqiptare.al/2026/12/27/shifrat-te-huajt-shpenzuan-800-milione-euro-ne-shqiperi-blene-apartamente-dhe-toka-ne-janar-shtator-2026/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "kosovo-investment-climate-fdi-nine-months-2026-12-20",
+  "date": "2026-12-20",
+  "country": "Kosovo",
+  "category": "Investment climate",
+  "headline": "Kosovo's FDI rises 7.1% to €797.7m in Jan–Sep 2026; real estate still takes two-thirds",
+  "summary": "Central Bank of Kosovo data show foreign direct investment reached €797.7 million in the first nine months of 2026, €53.2 million or 7.14% more than a year earlier. Real estate accounted for €538.1 million but fell 6.8% from €577.6 million, while energy drew €82.7 million, finance and insurance €64.5 million and manufacturing €35.6 million, up 21.5%.",
+  "why": "The figures matter for developers and diaspora buyers, and the modest rise in manufacturing investment is relevant to firms weighing production in Kosovo. Manufacturing remains under 5% of FDI, and the data are preliminary and can be revised.",
+  "sources": [
+   {
+    "name": "Bota Sot (CBK data)",
+    "url": "https://www.botasot.info/ekonomi/2561314/mergata-dergon-1-25-miliarde-euro-ne-kosove-patundshmerite-dominojne-investimet-e-huaja/"
+   },
+   {
+    "name": "24 Orë",
+    "url": "https://24-ore.com/mergata-dergoi-125-miliarde-euro-ne-kosove-per-dhjete-muaj-investimet-e-huaja-arriten-ne-7977-milione-euro/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-investment-climate-dutch-fdi-stock-2026-12-26",
+  "date": "2026-12-26",
+  "country": "Albania",
+  "category": "Investment climate",
+  "headline": "Albania's Dutch-registered investment stock reaches €3.05bn, up 14% in a year",
+  "summary": "Bank of Albania figures reported by the state news agency ATA put the stock of direct investment from the Netherlands at €3.05 billion, 14% higher than a year earlier, with new inflows of €141 million in January–September 2026, up 8.5%. The capital is concentrated in energy, hydrocarbons and technology, including Shell's oil and gas exploration at Shpirag in Berat.",
+  "why": "The data are relevant to investors in Albania's energy and resource sectors. Much of the money comes from international groups routing operations through Dutch holding companies, so the figures do not show purely Dutch investors.",
+  "sources": [
+   {
+    "name": "ATA",
+    "url": "https://en.ata.gov.al/2026/12/26/dutch-investment-stock-in-albania-reaches-3-05-billion-euros/"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
   "id": "albania-macro-q3-gdp-growth-2026-12-24",
   "date": "2026-12-24",
   "country": "Albania",
