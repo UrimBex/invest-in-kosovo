@@ -1,5 +1,77 @@
 [
  {
+  "id": "kosovo-macro-capital-spending-below-2011-2026-12-27",
+  "date": "2026-12-27",
+  "country": "Kosovo",
+  "category": "Macro",
+  "headline": "Kosovo spends €306m on capital projects in Jan–Nov 2026, €43m less than in the same months of 2011",
+  "summary": "Central-government capital spending reached about €306m by 1 December, against an allocation of roughly €751m for the year and €349m spent in the same period of 2011, when the total budget was about a third of today's €4bn. In 2023–2025 Kosovo executed between 57% and 66% of planned capital budgets, with December usually accounting for about a third of yearly capital spending.",
+  "why": "Slow public investment matters for contractors, suppliers and businesses waiting on roads, energy and utility projects, and it can hold back growth figures. The Finance Ministry has cited procurement complaints and the absence of a budget in January–February; how much will be spent in December is not yet known.",
+  "sources": [
+   {
+    "name": "KOHA",
+    "url": "https://www.koha.net/lajmet-e-mbremjes-ktv/investimet-kapitale-sivjet-me-te-uleta-se-ne-vitin-2011"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-macro-foreign-arrivals-november-2026-12-23",
+  "date": "2026-12-23",
+  "country": "Albania",
+  "category": "Macro",
+  "headline": "Albania's foreign visitor entries fall 6.8% in November 2026 to about 587,000, INSTAT says",
+  "summary": "Foreign citizens made 587,427 entries into Albania in November, 6.8% fewer than a year earlier, while entries by Albanian citizens edged up 0.4%. Over January–November foreign entries totalled about 12.1m, still 2.9% above the same period of 2025.",
+  "why": "The figures matter for hotel, tourism and coastal real estate investors, as November follows earlier signs of a softer season. INSTAT has temporarily withheld the breakdown by region and travel purpose while data are checked, so it is unclear which markets drove the decline.",
+  "sources": [
+   {
+    "name": "INSTAT",
+    "url": "https://www.instat.gov.al/media/0gsha5xf/levizjet-e-shtetasve-nentor-2026.pdf"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
+  "id": "north-macedonia-macro-external-debt-q3-2026-12-28",
+  "date": "2026-12-28",
+  "country": "North Macedonia",
+  "category": "Macro",
+  "headline": "North Macedonia's gross external debt reaches €13.14bn, or 72.2% of GDP, at end-September 2026",
+  "summary": "Central bank data show gross external debt rose by only €15m in the third quarter but by €1.065bn (8.8%) since the end of 2025, with the state's borrowing adding about €554m. Net external debt stood at about €4.7bn, or 25.9% of projected GDP, after falling €76m in the quarter.",
+  "why": "Rising state external borrowing is relevant to bond investors, banks and rating watchers, while the net position shows foreign assets partly offset the debt. Part of the increase reflects the central bank's reserve management, and figures are based on projected GDP, so ratios may be revised.",
+  "sources": [
+   {
+    "name": "360 Stepeni (NBRNM data)",
+    "url": "https://360stepeni.mk/bruto-nadvoreshniot-dolg-na-72-2-od-bdp-za-devet-mesetsi-porasnal-za-1-06-milijardi-evra/"
+   },
+   {
+    "name": "Biznis Vesti",
+    "url": "https://biznisvesti.mk/soopshtenie-za-dvizhenata-na-bruto-nadvoreshniot-dolg-nadvoreshnite-pobaruvana-i-megunarodnata-investitsiska-pozitsija-vo-tretiot-kvartal-od-2026-godina/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "north-macedonia-companies-fortune-500-factory-2026-12-25",
+  "date": "2026-12-25",
+  "country": "North Macedonia",
+  "category": "Companies & deals",
+  "headline": "North Macedonia's PM says an unnamed Fortune 500 firm moving output from China will open a factory",
+  "summary": "Prime Minister Hristijan Mickoski said a US multinational on the Fortune 500 list will open its first plant in North Macedonia after shifting production out of China, and that the government has already adopted a decision on it. He added that about 15 investment talks are under way, including an EU-linked investor in final negotiations for two non-automotive factories.",
+  "why": "If confirmed, the projects would add demand for skilled labour, suppliers and industrial land, notably for firms in the country's industrial zones. The company, investment size, jobs and location have not been disclosed, so the announcement remains unverified in detail.",
+  "sources": [
+   {
+    "name": "MIA",
+    "url": "https://mia.mk/story/%D0%BC%D0%B8%D1%86%D0%BA%D0%BE%D1%81%D0%BA%D0%B8-%D0%BD%D0%B0%D1%98%D0%B0%D0%B2%D0%B8-%D0%BD%D0%B5%D0%BA%D0%BE%D0%BB%D0%BA%D1%83-%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%B8-%D0%B2%D0%BB%D0%B0%D0%B4%D0%B0%D1%82%D0%B0-%D0%B4%D0%BE%D0%BD%D0%B5%D1%81%D0%B5-%D0%BE%D0%B4%D0%BB%D1%83%D0%BA%D0%B0-%D0%B7%D0%B0-%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%B8-%D0%BE%D0%B4-%D1%81%D0%B0%D0%B4-%D0%B8-%D0%B5%D1%83"
+   },
+   {
+    "name": "Republika",
+    "url": "https://english.republika.mk/macedonia/government-negotiating-major-investmenets-from-the-us-and-the-eu/"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
   "id": "albania-real-estate-fdi-property-nine-months-2026-12-24",
   "date": "2026-12-24",
   "country": "Albania",
