@@ -1,5 +1,85 @@
 [
  {
+  "id": "kosovo-central-bank-bqk-forecast-2027-2026-12-28",
+  "date": "2026-12-28",
+  "country": "Kosovo",
+  "category": "Central bank",
+  "headline": "Kosovo's central bank sees 4.2% growth in 2026 and 4% in 2027, with inflation easing to 4.5%",
+  "summary": "The Central Bank of Kosovo (BQK) expects GDP to grow 4.2% in 2026 and forecasts 4% for 2027, while average inflation is put at 6.7% this year (6.6% in January–November) before slowing to a projected 4.5% next year. Governor Ahmet Ismaili also said remittances should reach about €1.5bn in 2026, up 7.1%, foreign direct investment is around €800m mainly from Germany and Switzerland, and household loans rose 17.8% to €3.3bn.",
+  "why": "Businesses, borrowers and diaspora property buyers face continued high prices in 2027 even as inflation slows, with energy and services the main drivers. The BQK says its 2027 forecast may be revised early in the year depending on the new budget law.",
+  "sources": [
+   {
+    "name": "KosovaPress",
+    "url": "https://kosovapress.com/article/ekonomia-e-kosoves-ne-vitin-2026-eshte-4-2-per-qind-inflacioni-6-7-per-qind-keto-jane-parashikimet-per-vitin-e-ardhshem"
+   },
+   {
+    "name": "N1 (Beta)",
+    "url": "https://n1info.rs/vesti/kosovo-privredni-rast-inflacija-u-2027-godini/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-central-bank-record-euro-purchases-2026-12-29",
+  "date": "2026-12-29",
+  "country": "Albania",
+  "category": "Central bank",
+  "headline": "Bank of Albania buys a record €1.43bn in January–September 2026 as the lek keeps strengthening",
+  "summary": "Bank of Albania data show it bought about €1.43bn in the first nine months of 2026, close to €1.1bn to slow the lek's appreciation plus €340m for reserve accumulation, compared with €729m in all of 2025 and €649m in 2024. Despite the purchases, the euro fell from about 97 lek in January to 89.7 lek in September.",
+  "why": "A stronger lek squeezes exporters, tourism businesses and diaspora households whose euro income buys less in Albania, while making euro-priced property and imports relatively cheaper in lek. Purchases continued in October–December, but the bank publishes intervention data with a three-month lag, so the full-year total is not expected until around March 2027.",
+  "sources": [
+   {
+    "name": "Reporter.al (BIRN Albania)",
+    "url": "https://www.reporter.al/2026/12/29/banka-e-shqiperise-bleu-1-43-miliarde-euro-gjate-ketij-viti/"
+   },
+   {
+    "name": "Shekulli",
+    "url": "https://shekulli.com.al/euro-ne-renie-banka-e-shqiperise-bleu-1-43-miliarde-euro-gjate-ketij-viti-i33687"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "north-macedonia-companies-us-defence-investment-mou-2026-12-28",
+  "date": "2026-12-28",
+  "country": "North Macedonia",
+  "category": "Companies & deals",
+  "headline": "North Macedonia signs MoU with an unnamed US defence firm for up to €70m and about 130 jobs",
+  "summary": "Prime Minister Hristijan Mickoski announced that North Macedonia signed a memorandum of cooperation with an American military-industry company planning an investment of up to €70m and about 130 new jobs. On 29 December he added that the export-oriented project could employ 130–150 people at full scale.",
+  "why": "If realised, the project would add a new manufacturing segment for local suppliers and the labour market. The company, location and timetable have not been disclosed, and a memorandum is not a binding investment contract.",
+  "sources": [
+   {
+    "name": "Makfax",
+    "url": "https://makfax.com.mk/ekonomija/mickoski-najavi-amerikanska-investicija-vo-voenata-industrija-od-70-milioni-evra/"
+   },
+   {
+    "name": "Beta",
+    "url": "https://beta.rs/content/258459-severna-makedonija-potpisan-memorandum-o-saradnji-sa-americkom-kompanijom-vojne-industrije"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
+  "id": "north-macedonia-energy-regulated-power-prices-2027-2026-12-25",
+  "date": "2026-12-25",
+  "country": "North Macedonia",
+  "category": "Energy",
+  "headline": "North Macedonia lifts regulated power prices from January: 14.56% for firms, up to 13.34% for homes",
+  "summary": "North Macedonia's Energy Regulatory Commission (RKE) set regulated electricity price increases from 1 January 2027 of 2.91% and 3.88% in the first two household consumption blocks, 11.07% and 13.34% in the third and fourth, 3.34% for the cheap tariff and 14.56% for legal entities. The first two blocks cover close to 85% of household use, and the regulator based the change on power bought from state producer ESM at an average of €67.70/MWh, up from €65.",
+  "why": "Small businesses still on regulated supply face the steepest rise, while most companies already buy power on the free market. Final block prices are calculated by universal supplier EVN Home under regulator oversight, and the rise follows a 30-day electricity crisis declared in December.",
+  "sources": [
+   {
+    "name": "Bloomberg Adria",
+    "url": "https://mk.bloombergadria.com/pazari/surovini/119448/strujata-poskapuva-od-291-do-133-otsto/news"
+   },
+   {
+    "name": "Makfax",
+    "url": "https://makfax.com.mk/makedonija/od-1-januari-strujata-poskapuva-rke-gi-objavi-novite-ceni/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
   "id": "albania-policy-grant-2027-startups-2026-12-29",
   "date": "2026-12-29",
   "country": "Albania",
