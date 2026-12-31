@@ -1,5 +1,65 @@
 [
  {
+  "id": "kosovo-trade-customs-revenue-2026-2026-12-30",
+  "date": "2026-12-30",
+  "country": "Kosovo",
+  "category": "Trade",
+  "headline": "Kosovo Customs collects €2.055bn in 2026, up 6.6%, as exports jump 24% to €1.17bn",
+  "summary": "Kosovo Customs reported revenue of €2.055bn up to 28 December 2026, €127m (6.6%) more than in the same period of 2025, while goods exports rose 24% to €1.168bn and imports grew 9.1% to €7.645bn. Tax exemptions granted reached €533m, including about €224m in waived taxes on inputs for local producers.",
+  "why": "Importers, exporters and the state budget all depend on these flows: faster export growth narrows the gap only slightly, as imports remain about 6.5 times larger. Customs plans new scanners, the NCTS transit system and a Single Window in 2027, but gave no timetable or revenue target.",
+  "sources": [
+   {
+    "name": "Telegrafi",
+    "url": "https://telegrafi.com/dogana-e-kosoves-mbyll-vitin-2026-me-2-05-miliarde-euro-te-hyra-rriten-eksportet-per-24-per-qind/?geo=US"
+   },
+   {
+    "name": "Klan Kosova",
+    "url": "https://klankosova.tv/dogana-me-127-milione-euro-me-shume-te-hyra-gjate-vitit-2026-rriten-edhe-eksportet"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-banking-new-loans-record-2026-12-30",
+  "date": "2026-12-30",
+  "country": "Albania",
+  "category": "Banking & finance",
+  "headline": "Albania's new bank loans hit a record 412bn lek in January–November 2026, up 10%",
+  "summary": "Bank of Albania data show banks issued 412bn lek of new loans in the first 11 months of 2026, 10% more than a year earlier and the highest for the period on record. Lending to individuals rose 19.7% to 137.3bn lek, with housing loans up 11.6%, while new business loans grew 8.2% to 270.6bn lek; the total loan stock reached about 1.03 trillion lek, up 10.9%.",
+  "why": "Strong household borrowing supports property demand, relevant to developers and diaspora buyers, while firms are borrowing more to expand. Media reports note household credit kept growing despite the central bank's lending restrictions, and how far rising inflation slows it in 2027 is unclear.",
+  "sources": [
+   {
+    "name": "ATA",
+    "url": "https://ata.gov.al/2026/12/30/kreditimi-nivele-rekord-ne-2026-huate-e-reja-kalojne-412-miliarde-leke/"
+   },
+   {
+    "name": "Monitor.al",
+    "url": "https://monitor.al/kreditimi-i-ekonomise-drejt-mbylljes-me-rritje-dyshiforre-te-vitit-2026/"
+   },
+   {
+    "name": "ABC News Albania",
+    "url": "https://abcnews.al/ekonomia-mbeshtetet-me-hua-bsh-kredia-arrin-nivelin-412-miliarde-leke-ne-11-muaj/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "albania-energy-new-capacity-auction-2027-2026-12-28",
+  "date": "2026-12-28",
+  "country": "Albania",
+  "category": "Energy",
+  "headline": "Albania says over 700 MW of new power capacity added, plans a solar-plus-storage auction in Q1 2027",
+  "summary": "Albania's energy minister Enea Karakaçi said more than 700 MW of new generation, mostly solar, is now in place, and that US developer CWP has been authorised for a 600 MW wind farm in Tropojë. The next renewables auction, backed by the EBRD and including battery storage alongside solar, is planned for the first quarter of 2027.",
+  "why": "Renewable developers and storage investors gain a new tender, while businesses remain exposed to import costs after a dry year left Drin reservoirs low and demand hit a record in early December. The goal of becoming a net power exporter by 2030 is a government target, and the Tropojë project's timeline was not given.",
+  "sources": [
+   {
+    "name": "ATA",
+    "url": "https://en.ata.gov.al/2026/12/28/albania-targets-energy-independence-by-2030-adds-over-700-mw-in-new-generation-capacity/"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
   "id": "kosovo-central-bank-bqk-forecast-2027-2026-12-28",
   "date": "2026-12-28",
   "country": "Kosovo",
