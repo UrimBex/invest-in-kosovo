@@ -1,5 +1,57 @@
 [
  {
+  "id": "north-macedonia-macro-industrial-output-november-2026-12-30",
+  "date": "2026-12-30",
+  "country": "North Macedonia",
+  "category": "Macro",
+  "headline": "North Macedonia's industrial output rises 0.6% in November; up 0.8% in January–November",
+  "summary": "North Macedonia's industrial production grew 0.6% year on year in November 2026, with power and heat supply up 8.7% and manufacturing up 0.4%, while mining fell 4.5%, according to the State Statistical Office. Over January–November output was 0.8% higher than a year earlier, led by non-metallic minerals (+43.3%), wood processing (+24.7%) and electronics (+20.8%), while clothing, metals and machinery declined.",
+  "why": "Manufacturers, exporters and investors in the country's industrial zones are most affected, as growth remains modest and uneven across sectors. Whether new factory projects announced by the government lift output in 2027 is not yet visible in the data.",
+  "sources": [
+   {
+    "name": "Plusinfo (State Statistical Office data)",
+    "url": "https://plusinfo.mk/industriskoto-proizodstvo-porasna-za-0-6-vo-noemvri-go-vlecheshe-energetikata/"
+   },
+   {
+    "name": "Sloboden Pecat",
+    "url": "https://www.slobodenpecat.mk/shto-se-sluchuva-vo-fabrikite-edna-industriska-granka-so-enormno-proizvodstvo-druga-dozhivea-golem-pad/"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
+  "id": "kosovo-energy-kosovo-a-record-output-2026-12-31",
+  "date": "2026-12-31",
+  "country": "Kosovo",
+  "category": "Energy",
+  "headline": "Kosovo's Kosovo A power plant raises 2026 output 22.9%, its highest in 43 years, KEK says",
+  "summary": "State power producer KEK said the three operating units of the Kosovo A coal plant produced 22.9% more electricity in 2026 than in 2025, the largest annual output in 43 years. Even so, Kosovo generated less than half the electricity it consumed this winter, one of the two Kosovo B units is out of service, and power restrictions began in early December.",
+  "why": "Businesses and households remain exposed to costly imports and supply restrictions during cold spells despite higher domestic output. How long the ageing Kosovo A units can sustain this level, and when new capacity arrives, is not settled.",
+  "sources": [
+   {
+    "name": "Kosovo Online (citing KEK)",
+    "url": "https://www.kosovo-online.com/vesti/ekonomija/kek-rekordna-proizvodnja-struje-u-termoelektrani-kosovo-31-12-2026"
+   }
+  ],
+  "linkedin": "skip"
+ },
+ {
+  "id": "albania-investment-fdi-austria-turkey-2026-12-26",
+  "date": "2026-12-26",
+  "country": "Albania",
+  "category": "Investment climate",
+  "headline": "Austria and Türkiye lead new FDI into Albania in Jan–Sep 2026 with about €175m each",
+  "summary": "Bank of Albania data show Austrian direct investment inflows of €176m in January–September 2026, up 69% year on year, just ahead of Türkiye at €175m, up 37%. Türkiye's total investment stock reached €1.54bn at end-September (+14%) and Austria's €1.16bn (+23%), with Austrian capital concentrated in energy, construction and financial services.",
+  "why": "Investors and businesses in energy, construction and banking are most exposed to these flows, which broaden Albania's investor base beyond real estate. Official statistics do not break down investment by country and sector together, so it is unclear how much of the rise goes to productive activity.",
+  "sources": [
+   {
+    "name": "Albanian Daily News (Bank of Albania data)",
+    "url": "https://albaniandailynews.com/news/austria-turkey-lead-foreign-investment-in-2026"
+   }
+  ],
+  "linkedin": "pending"
+ },
+ {
   "id": "kosovo-trade-customs-revenue-2026-2026-12-30",
   "date": "2026-12-30",
   "country": "Kosovo",
